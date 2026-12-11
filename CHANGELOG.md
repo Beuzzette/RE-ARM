@@ -1,5 +1,11 @@
 # Versions de RE:ARM
 
+## 1.5.0 · 2026-12-11
+
+Téléphone : bouton « Drone » en haut à droite, avec un choix USB-C ou backpack ELRS avant la connexion ; thème sombre par défaut ; chargement des logs animé (drone et pourcentage), décodage en arrière-plan sans figer l'écran.
+
+SHA-256 de l'APK : `6d73f3a69e4acd4b1dfe4fb7f6df74d70643df9a7d1fb636252b1b2b99084fcf`
+
 ## 1.4.0 · 2026-12-11
 
 Lecture des paramètres ArduPilot par MAVLink, par défaut sur une liaison radio (backpack ELRS en USB ou en WiFi) ; nom du drone et dossier Documents/RE-ARM sur le téléphone, rangé par type puis par drone ; connexion WiFi au backpack ELRS (UDP 14550) conservée.
