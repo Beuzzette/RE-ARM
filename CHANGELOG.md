@@ -1,5 +1,11 @@
 # Versions de RE:ARM
 
+## 1.9.4 · 2026-12-11
+
+Assistant pas à pas en catégories dépliables. Page .param : boutons d'envoi et de téléchargement sur une ligne. Téléphone : comparer les paramètres d'un log ouvert.
+
+SHA-256 de l'APK : `f8fc4bf03054aa4272c832955b56daac365b0003a43cc3036b790b0d7e8c7dcc`
+
 ## 1.9.3 · 2026-12-11
 
 Téléphone : accès direct aux paramètres d'un log ouvert.

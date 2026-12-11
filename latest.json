@@ -1,25 +1,25 @@
 {
-  "version": "1.9.3",
+  "version": "1.9.4",
   "date": "2026-12-11",
-  "notes": "Téléphone : accès direct aux paramètres d'un log ouvert.",
+  "notes": "Assistant pas à pas en catégories dépliables. Page .param : boutons d'envoi et de téléchargement sur une ligne. Téléphone : comparer les paramètres d'un log ouvert.",
   "apk": "RE-ARM.apk",
-  "size": 9051262,
-  "sha256": "b48c83124859771aef9bf4096c1e298b2f7572abf4b5668f549b3d5e8756ff5d",
+  "size": 9051830,
+  "sha256": "f8fc4bf03054aa4272c832955b56daac365b0003a43cc3036b790b0d7e8c7dcc",
   "desktop": {
     "win-x64": {
-      "file": "RE-ARM-Setup-1.9.3.exe",
-      "size": 127888581,
-      "sha256": "756a8d9769657b5b0bc5228cfb0a2bee433a6f4002d7b51de7d203548eceda8a"
+      "file": "RE-ARM-Setup-1.9.4.exe",
+      "size": 127889805,
+      "sha256": "32c1d15d2c742ffb14546d75a4ad5e127b957e416266ff30e1fedc2977593045"
     },
     "linux-arm64": {
-      "file": "RE-ARM-1.9.3-arm64.AppImage",
-      "size": 134593094,
-      "sha256": "2363f58a83ec2d57d40f53b1588a867db7d384809f9b48f5b2756c893b0e75f1"
+      "file": "RE-ARM-1.9.4-arm64.AppImage",
+      "size": 134589906,
+      "sha256": "f71163a48d9a11814c796a886fa62c719077a2fc90781c56ecafc919f510baaf"
     },
     "linux-x64": {
-      "file": "RE-ARM-1.9.3-x86_64.AppImage",
-      "size": 133525741,
-      "sha256": "d86a90581651fecbc256123837f8d741151eb2363a549b65faf74e35a6cc08bc"
+      "file": "RE-ARM-1.9.4-x86_64.AppImage",
+      "size": 133522610,
+      "sha256": "f3e926571f74e5903c8255ac95dd469f7e0da9249c5d5f1c830743bd203dbc5e"
     }
   }
 }
