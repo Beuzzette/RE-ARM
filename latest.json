@@ -1,8 +1,8 @@
 {
-  "version": "1.8.2",
+  "version": "1.8.3",
   "date": "2026-12-11",
-  "notes": "Télémétrie INAV en MAVLink (backpack ELRS en WiFi ou module ELRS en USB-C) : modes de vol INAV, failsafe, point de départ. Accueil du téléphone : boutons sur deux colonnes.",
+  "notes": "Corrections mineures.",
   "apk": "RE-ARM.apk",
-  "size": 9046598,
-  "sha256": "cedde802793738872bb0fc3f931e90e74920c2244449957fc9583c2f3ffce508"
+  "size": 9047286,
+  "sha256": "a34e7720b9a7ec1c89d66f1e34d26ace71ed702d31a6b5dac8ff13dafd140f3f"
 }

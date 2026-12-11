@@ -1,5 +1,11 @@
 # Versions de RE:ARM
 
+## 1.8.3 · 2026-12-11
+
+Corrections mineures.
+
+SHA-256 de l'APK : `a34e7720b9a7ec1c89d66f1e34d26ace71ed702d31a6b5dac8ff13dafd140f3f`
+
 ## 1.8.2 · 2026-12-11
 
 Télémétrie INAV en MAVLink (backpack ELRS en WiFi ou module ELRS en USB-C) : modes de vol INAV, failsafe, point de départ. Accueil du téléphone : boutons sur deux colonnes.
