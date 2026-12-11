@@ -1,5 +1,11 @@
 # Versions de RE:ARM
 
+## 1.7.1 · 2026-12-11
+
+Recherche de mise à jour à chaque ouverture de l'application (et au retour dans l'application), nouvelle version visible aussitôt publiée. Panneau de version redessiné : carte licence, bouton « Application à jour » ou « Mettre à jour ».
+
+SHA-256 de l'APK : `4c80c3793bdd5fc2c3f906245a09e1542284895eb69df9dc02cc973c33e89f94`
+
 ## 1.7.0 · 2026-12-11
 
 Envoi de configuration sur le drone. ArduPilot : fichier .param / .json ou configuration de « Paramétrer le drone », revue des changements, sauvegarde, écriture vérifiée, calibrations et identité non recopiées, redémarrage du contrôleur (USB ou backpack ELRS). Betaflight / INAV : fichier diff, dump ou préset (bouton « Envoyer au drone » dans l'onglet Préset), revue, sauvegarde, relecture puis choix d'enregistrer ou d'annuler (USB). Écran des paramètres sur téléphone : boutons sur une ligne.
