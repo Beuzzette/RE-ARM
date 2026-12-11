@@ -1,5 +1,11 @@
 # Versions de RE:ARM
 
+## 1.9.5 · 2026-12-11
+
+Assistant pas à pas : sous-catégories dépliables et paramètres en dalles alternées.
+
+SHA-256 de l'APK : `54a063b5efe29fa2d06634069ea42ce7af0a33bdc8edc63bedf1ce51e4e0c208`
+
 ## 1.9.4 · 2026-12-11
 
 Assistant pas à pas en catégories dépliables. Page .param : boutons d'envoi et de téléchargement sur une ligne. Téléphone : comparer les paramètres d'un log ouvert.
