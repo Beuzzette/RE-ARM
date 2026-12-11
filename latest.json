@@ -1,8 +1,8 @@
 {
-  "version": "1.6.0",
+  "version": "1.7.0",
   "date": "2026-12-11",
-  "notes": "Graphiques d'analyse du vol : zoom à deux doigts et déplacement directement dans les courbes sur téléphone (double toucher ou bouton « Vue complète » pour revenir au vol entier), sans zoomer l'application.",
+  "notes": "Envoi de configuration sur le drone. ArduPilot : fichier .param / .json ou configuration de « Paramétrer le drone », revue des changements, sauvegarde, écriture vérifiée, calibrations et identité non recopiées, redémarrage du contrôleur (USB ou backpack ELRS). Betaflight / INAV : fichier diff, dump ou préset (bouton « Envoyer au drone » dans l'onglet Préset), revue, sauvegarde, relecture puis choix d'enregistrer ou d'annuler (USB). Écran des paramètres sur téléphone : boutons sur une ligne.",
   "apk": "RE-ARM.apk",
-  "size": 9007806,
-  "sha256": "d4c7297774a7c92d48ebcad0d8bd14a04ebe7b3e46b5f8f80e52e46f6b5bc255"
+  "size": 9016850,
+  "sha256": "06bfc057225f567b78b45c6723aafcd7e4c14ae9b51a9dee895d8486d0154e0e"
 }
