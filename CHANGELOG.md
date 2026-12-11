@@ -1,5 +1,11 @@
 # Versions de RE:ARM
 
+## 1.7.2 · 2026-12-11
+
+Panneau de version : le reste de l'écran est assombri quand il est ouvert, pour bien distinguer les informations ; un toucher à côté le ferme.
+
+SHA-256 de l'APK : `992b70515fde9719e4e9e1f32b684a2face2e681a6ef553bf75041569d93024e`
+
 ## 1.7.1 · 2026-12-11
 
 Recherche de mise à jour à chaque ouverture de l'application (et au retour dans l'application), nouvelle version visible aussitôt publiée. Panneau de version redessiné : carte licence, bouton « Application à jour » ou « Mettre à jour ».

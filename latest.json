@@ -1,8 +1,8 @@
 {
-  "version": "1.7.1",
+  "version": "1.7.2",
   "date": "2026-12-11",
-  "notes": "Recherche de mise à jour à chaque ouverture de l'application (et au retour dans l'application), nouvelle version visible aussitôt publiée. Panneau de version redessiné : carte licence, bouton « Application à jour » ou « Mettre à jour ».",
+  "notes": "Panneau de version : le reste de l'écran est assombri quand il est ouvert, pour bien distinguer les informations ; un toucher à côté le ferme.",
   "apk": "RE-ARM.apk",
-  "size": 9018082,
-  "sha256": "4c80c3793bdd5fc2c3f906245a09e1542284895eb69df9dc02cc973c33e89f94"
+  "size": 9031602,
+  "sha256": "992b70515fde9719e4e9e1f32b684a2face2e681a6ef553bf75041569d93024e"
 }
