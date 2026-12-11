@@ -1,5 +1,11 @@
 # Versions de RE:ARM
 
+## 1.9.3 · 2026-12-11
+
+Téléphone : accès direct aux paramètres d'un log ouvert.
+
+SHA-256 de l'APK : `b48c83124859771aef9bf4096c1e298b2f7572abf4b5668f549b3d5e8756ff5d`
+
 ## 1.9.2 · 2026-12-11
 
 Page .param : mise en page corrigée, modèle du drone rempli automatiquement.

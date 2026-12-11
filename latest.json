@@ -1,25 +1,25 @@
 {
-  "version": "1.9.2",
+  "version": "1.9.3",
   "date": "2026-12-11",
-  "notes": "Page .param : mise en page corrigée, modèle du drone rempli automatiquement.",
+  "notes": "Téléphone : accès direct aux paramètres d'un log ouvert.",
   "apk": "RE-ARM.apk",
-  "size": 9051130,
-  "sha256": "adbee00a545e487066b3ef7de31ab99a58ba592f1faf6abd0c8df48d091a49e8",
+  "size": 9051262,
+  "sha256": "b48c83124859771aef9bf4096c1e298b2f7572abf4b5668f549b3d5e8756ff5d",
   "desktop": {
     "win-x64": {
-      "file": "RE-ARM-Setup-1.9.2.exe",
-      "size": 127888209,
-      "sha256": "97573c3d3d9d58ba6e080ef92cc7e5a4cfaf7211dcd07c630a26d9b00c224ce6"
+      "file": "RE-ARM-Setup-1.9.3.exe",
+      "size": 127888581,
+      "sha256": "756a8d9769657b5b0bc5228cfb0a2bee433a6f4002d7b51de7d203548eceda8a"
     },
     "linux-arm64": {
-      "file": "RE-ARM-1.9.2-arm64.AppImage",
-      "size": 134593393,
-      "sha256": "89cc92247edc212c47aa446fe756abd0b8c0b567884a749f56ba83c74ad21755"
+      "file": "RE-ARM-1.9.3-arm64.AppImage",
+      "size": 134593094,
+      "sha256": "2363f58a83ec2d57d40f53b1588a867db7d384809f9b48f5b2756c893b0e75f1"
     },
     "linux-x64": {
-      "file": "RE-ARM-1.9.2-x86_64.AppImage",
-      "size": 133526101,
-      "sha256": "07be8effed26181239d26aab6698cef88dd5d4d4c8c23e1201f1af0c9e95ee44"
+      "file": "RE-ARM-1.9.3-x86_64.AppImage",
+      "size": 133525741,
+      "sha256": "d86a90581651fecbc256123837f8d741151eb2363a549b65faf74e35a6cc08bc"
     }
   }
 }
