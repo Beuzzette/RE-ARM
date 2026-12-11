@@ -1,0 +1,8 @@
+{
+  "version": "1.2.0",
+  "date": "2026-12-11",
+  "notes": "Première version publique : licences par appareil (identifiant à transmettre à l'administrateur), gestion des licences dans l'application pour les administrateurs, mises à jour automatiques depuis ce dépôt, APK signé de production.",
+  "apk": "RE-ARM.apk",
+  "size": 8968816,
+  "sha256": "1112f310b1d3cea4467e9dc7fa903163b158118236bd7b07537d56ed3010b978"
+}
