@@ -1,5 +1,11 @@
 # Versions de RE:ARM
 
+## 1.8.1 · 2026-12-11
+
+Télémétrie : nouvelle page dédiée « Télémétrie » (menu et accueil du téléphone). Télémétrie Betaflight / INAV en CRSF par le backpack ELRS en WiFi. Connexion possible aussi par le module ELRS branché en USB-C (Nomad, ArduPilot en MAVLink). Page « Retrouver mon drone » accessible à tout moment depuis la page Télémétrie.
+
+SHA-256 de l'APK : `90ae28bbf02ecb52a7c3659782f1151473f95290ab2ae824b39cab9de87a6331`
+
 ## 1.8.0 · 2026-12-11
 
 Nouveau : télémétrie ArduPilot en direct par le backpack ELRS. Cockpit façon glass cockpit (horizon, vitesse, altitude, cap, batterie, liaison), carte du vol, et écran « Retrouver mon drone » avec cap et distance depuis la position du téléphone. La dernière position est enregistrée en cas de crash. Par le backpack, on choisit maintenant entre télémétrie et lecture des paramètres.

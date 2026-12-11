@@ -1,8 +1,8 @@
 {
-  "version": "1.8.0",
+  "version": "1.8.1",
   "date": "2026-12-11",
-  "notes": "Nouveau : télémétrie ArduPilot en direct par le backpack ELRS. Cockpit façon glass cockpit (horizon, vitesse, altitude, cap, batterie, liaison), carte du vol, et écran « Retrouver mon drone » avec cap et distance depuis la position du téléphone. La dernière position est enregistrée en cas de crash. Par le backpack, on choisit maintenant entre télémétrie et lecture des paramètres.",
+  "notes": "Télémétrie : nouvelle page dédiée « Télémétrie » (menu et accueil du téléphone). Télémétrie Betaflight / INAV en CRSF par le backpack ELRS en WiFi. Connexion possible aussi par le module ELRS branché en USB-C (Nomad, ArduPilot en MAVLink). Page « Retrouver mon drone » accessible à tout moment depuis la page Télémétrie.",
   "apk": "RE-ARM.apk",
-  "size": 9042242,
-  "sha256": "285cdd788628ee05b88b098d1f767e2685ecce0069fb8259631475366743f07e"
+  "size": 9046042,
+  "sha256": "90ae28bbf02ecb52a7c3659782f1151473f95290ab2ae824b39cab9de87a6331"
 }
