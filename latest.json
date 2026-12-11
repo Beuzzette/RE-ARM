@@ -1,8 +1,8 @@
 {
-  "version": "1.5.0",
+  "version": "1.6.0",
   "date": "2026-12-11",
-  "notes": "Téléphone : bouton « Drone » en haut à droite, avec un choix USB-C ou backpack ELRS avant la connexion ; thème sombre par défaut ; chargement des logs animé (drone et pourcentage), décodage en arrière-plan sans figer l'écran.",
+  "notes": "Graphiques d'analyse du vol : zoom à deux doigts et déplacement directement dans les courbes sur téléphone (double toucher ou bouton « Vue complète » pour revenir au vol entier), sans zoomer l'application.",
   "apk": "RE-ARM.apk",
-  "size": 9006594,
-  "sha256": "6d73f3a69e4acd4b1dfe4fb7f6df74d70643df9a7d1fb636252b1b2b99084fcf"
+  "size": 9007806,
+  "sha256": "d4c7297774a7c92d48ebcad0d8bd14a04ebe7b3e46b5f8f80e52e46f6b5bc255"
 }

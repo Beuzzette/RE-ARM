@@ -1,5 +1,11 @@
 # Versions de RE:ARM
 
+## 1.6.0 · 2026-12-11
+
+Graphiques d'analyse du vol : zoom à deux doigts et déplacement directement dans les courbes sur téléphone (double toucher ou bouton « Vue complète » pour revenir au vol entier), sans zoomer l'application.
+
+SHA-256 de l'APK : `d4c7297774a7c92d48ebcad0d8bd14a04ebe7b3e46b5f8f80e52e46f6b5bc255`
+
 ## 1.5.0 · 2026-12-11
 
 Téléphone : bouton « Drone » en haut à droite, avec un choix USB-C ou backpack ELRS avant la connexion ; thème sombre par défaut ; chargement des logs animé (drone et pourcentage), décodage en arrière-plan sans figer l'écran.
