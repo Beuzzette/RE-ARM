@@ -1,8 +1,8 @@
 {
-  "version": "1.8.1",
+  "version": "1.8.2",
   "date": "2026-12-11",
-  "notes": "Télémétrie : nouvelle page dédiée « Télémétrie » (menu et accueil du téléphone). Télémétrie Betaflight / INAV en CRSF par le backpack ELRS en WiFi. Connexion possible aussi par le module ELRS branché en USB-C (Nomad, ArduPilot en MAVLink). Page « Retrouver mon drone » accessible à tout moment depuis la page Télémétrie.",
+  "notes": "Télémétrie INAV en MAVLink (backpack ELRS en WiFi ou module ELRS en USB-C) : modes de vol INAV, failsafe, point de départ. Accueil du téléphone : boutons sur deux colonnes.",
   "apk": "RE-ARM.apk",
-  "size": 9046042,
-  "sha256": "90ae28bbf02ecb52a7c3659782f1151473f95290ab2ae824b39cab9de87a6331"
+  "size": 9046598,
+  "sha256": "cedde802793738872bb0fc3f931e90e74920c2244449957fc9583c2f3ffce508"
 }

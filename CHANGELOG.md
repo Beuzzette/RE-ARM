@@ -1,5 +1,11 @@
 # Versions de RE:ARM
 
+## 1.8.2 · 2026-12-11
+
+Télémétrie INAV en MAVLink (backpack ELRS en WiFi ou module ELRS en USB-C) : modes de vol INAV, failsafe, point de départ. Accueil du téléphone : boutons sur deux colonnes.
+
+SHA-256 de l'APK : `cedde802793738872bb0fc3f931e90e74920c2244449957fc9583c2f3ffce508`
+
 ## 1.8.1 · 2026-12-11
 
 Télémétrie : nouvelle page dédiée « Télémétrie » (menu et accueil du téléphone). Télémétrie Betaflight / INAV en CRSF par le backpack ELRS en WiFi. Connexion possible aussi par le module ELRS branché en USB-C (Nomad, ArduPilot en MAVLink). Page « Retrouver mon drone » accessible à tout moment depuis la page Télémétrie.
