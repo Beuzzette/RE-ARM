@@ -1,5 +1,11 @@
 # Versions de RE:ARM
 
+## 1.9.0 · 2026-12-11
+
+Nouvelle application de bureau pour Windows et Linux (dont Raspberry Pi 4 et 5, système 64 bits) : paramétrage du drone en USB, télémétrie en direct par le backpack ELRS en WiFi ou en USB-C, et analyse de logs, avec mise à jour automatique.
+
+SHA-256 de l'APK : `3240bf2be2da23e78805144273d6a6c1519fc3149a17dbb348e1920a68d5e968`
+
 ## 1.8.5 · 2026-12-11
 
 Corrections mineures.

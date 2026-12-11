@@ -1,8 +1,25 @@
 {
-  "version": "1.8.5",
+  "version": "1.9.0",
   "date": "2026-12-11",
-  "notes": "Corrections mineures.",
+  "notes": "Nouvelle application de bureau pour Windows et Linux (dont Raspberry Pi 4 et 5, système 64 bits) : paramétrage du drone en USB, télémétrie en direct par le backpack ELRS en WiFi ou en USB-C, et analyse de logs, avec mise à jour automatique.",
   "apk": "RE-ARM.apk",
-  "size": 9048014,
-  "sha256": "43b15d525077a035e7fc86bf2f4d2d58e7a3225f8c581f36ee5ad1422ee43a8b"
+  "size": 9048766,
+  "sha256": "3240bf2be2da23e78805144273d6a6c1519fc3149a17dbb348e1920a68d5e968",
+  "desktop": {
+    "win-x64": {
+      "file": "RE-ARM-Setup-1.9.0.exe",
+      "size": 127888793,
+      "sha256": "c268b41e6147706cb36c56a5dd9c035eeffaa1d599cf6f706f5e1fd6349b0d99"
+    },
+    "linux-arm64": {
+      "file": "RE-ARM-1.9.0-arm64.AppImage",
+      "size": 134589534,
+      "sha256": "7eeff101298ff4090016c4bb27c724acb1b1c06e874ace3395c1b72b867adac9"
+    },
+    "linux-x64": {
+      "file": "RE-ARM-1.9.0-x86_64.AppImage",
+      "size": 133526311,
+      "sha256": "ea301285c51686d5d30d5ad39d6d02a8389781794fa6f380868def66a7a4f751"
+    }
+  }
 }
