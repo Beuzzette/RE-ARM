@@ -1,5 +1,11 @@
 # Versions de RE:ARM
 
+## 1.8.4 · 2026-12-11
+
+Corrections mineures.
+
+SHA-256 de l'APK : `9b746760be9435c2e9278238ccfe2d5c575d2aa88243c3320ee54c4a6aad6aa8`
+
 ## 1.8.3 · 2026-12-11
 
 Corrections mineures.
