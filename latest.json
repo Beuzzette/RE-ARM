@@ -1,8 +1,8 @@
 {
-  "version": "1.7.2",
+  "version": "1.8.0",
   "date": "2026-12-11",
-  "notes": "Panneau de version : le reste de l'écran est assombri quand il est ouvert, pour bien distinguer les informations ; un toucher à côté le ferme.",
+  "notes": "Nouveau : télémétrie ArduPilot en direct par le backpack ELRS. Cockpit façon glass cockpit (horizon, vitesse, altitude, cap, batterie, liaison), carte du vol, et écran « Retrouver mon drone » avec cap et distance depuis la position du téléphone. La dernière position est enregistrée en cas de crash. Par le backpack, on choisit maintenant entre télémétrie et lecture des paramètres.",
   "apk": "RE-ARM.apk",
-  "size": 9031602,
-  "sha256": "992b70515fde9719e4e9e1f32b684a2face2e681a6ef553bf75041569d93024e"
+  "size": 9042242,
+  "sha256": "285cdd788628ee05b88b098d1f767e2685ecce0069fb8259631475366743f07e"
 }

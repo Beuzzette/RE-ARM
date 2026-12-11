@@ -1,5 +1,11 @@
 # Versions de RE:ARM
 
+## 1.8.0 · 2026-12-11
+
+Nouveau : télémétrie ArduPilot en direct par le backpack ELRS. Cockpit façon glass cockpit (horizon, vitesse, altitude, cap, batterie, liaison), carte du vol, et écran « Retrouver mon drone » avec cap et distance depuis la position du téléphone. La dernière position est enregistrée en cas de crash. Par le backpack, on choisit maintenant entre télémétrie et lecture des paramètres.
+
+SHA-256 de l'APK : `285cdd788628ee05b88b098d1f767e2685ecce0069fb8259631475366743f07e`
+
 ## 1.7.2 · 2026-12-11
 
 Panneau de version : le reste de l'écran est assombri quand il est ouvert, pour bien distinguer les informations ; un toucher à côté le ferme.
