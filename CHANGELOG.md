@@ -1,5 +1,11 @@
 # Versions de RE:ARM
 
+## 1.3.0 · 2026-12-11
+
+Connexion sans fil au drone par le backpack ExpressLRS de la radio (MAVLink en UDP, port 14550) : bouton « Drone » → section « Sans fil ». ArduPilot uniquement ; télémétrie du backpack sur « WiFi », récepteur en protocole MAVLink, port série du contrôleur en MAVLink2.
+
+SHA-256 de l'APK : `fab880ca6182fea47187203b3ac099628d06b10d0366882d2935930bf2ce05e3`
+
 ## 1.2.0 · 2026-12-11
 
 Première version publique : licences par appareil (identifiant à transmettre à l'administrateur), gestion des licences dans l'application pour les administrateurs, mises à jour automatiques depuis ce dépôt, APK signé de production.
