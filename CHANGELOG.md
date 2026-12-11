@@ -1,5 +1,11 @@
 # Versions de RE:ARM
 
+## 1.9.2 · 2026-12-11
+
+Page .param : mise en page corrigée, modèle du drone rempli automatiquement.
+
+SHA-256 de l'APK : `adbee00a545e487066b3ef7de31ab99a58ba592f1faf6abd0c8df48d091a49e8`
+
 ## 1.9.1 · 2026-12-11
 
 Choix du port USB intégré à l'application sur ordinateur.
