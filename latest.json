@@ -1,25 +1,25 @@
 {
-  "version": "1.9.5",
-  "date": "2026-12-11",
-  "notes": "Assistant pas à pas : sous-catégories dépliables et paramètres en dalles alternées.",
+  "version": "1.9.6",
+  "date": "2026-12-12",
+  "notes": "Vol 3D : accélérations min et max dans le récapitulatif ; sur téléphone, récapitulatif accessible et chiffres clés sur la carte.",
   "apk": "RE-ARM.apk",
-  "size": 9052054,
-  "sha256": "54a063b5efe29fa2d06634069ea42ce7af0a33bdc8edc63bedf1ce51e4e0c208",
+  "size": 9053162,
+  "sha256": "79d3174ce73bcaa85dbde8d0f43433e5f870450c853a912cac35389795be1710",
   "desktop": {
     "win-x64": {
-      "file": "RE-ARM-Setup-1.9.5.exe",
-      "size": 127888270,
-      "sha256": "fa7676d4f3ab4dac195195272266cf49d27339476e4b1af4f34ae655d862ef52"
+      "file": "RE-ARM-Setup-1.9.6.exe",
+      "size": 127890277,
+      "sha256": "f2c5373308280e984a4019758e6e9784fcff7ab4e96b6f78215d2445bc22c3e2"
     },
     "linux-arm64": {
-      "file": "RE-ARM-1.9.5-arm64.AppImage",
-      "size": 134589389,
-      "sha256": "e0f882c769b29c0a90468a379804423b2aca78beb40fd062155adaf14b89b020"
+      "file": "RE-ARM-1.9.6-arm64.AppImage",
+      "size": 134584823,
+      "sha256": "d4c26b1b22b7bb90da4e1410b7096def45d86cf7dae95c247aa426c7a848c578"
     },
     "linux-x64": {
-      "file": "RE-ARM-1.9.5-x86_64.AppImage",
-      "size": 133522100,
-      "sha256": "9dba14440b8a0ce0cb0e443836b3e4a51d802b3903076f422937f485d52d0b73"
+      "file": "RE-ARM-1.9.6-x86_64.AppImage",
+      "size": 133517549,
+      "sha256": "7df94b7f4c7b180a57f93b27d986205c95e46c81f2795abec40048c30eb38e87"
     }
   }
 }

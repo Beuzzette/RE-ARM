@@ -1,5 +1,11 @@
 # Versions de RE:ARM
 
+## 1.9.6 · 2026-12-12
+
+Vol 3D : accélérations min et max dans le récapitulatif ; sur téléphone, récapitulatif accessible et chiffres clés sur la carte.
+
+SHA-256 de l'APK : `79d3174ce73bcaa85dbde8d0f43433e5f870450c853a912cac35389795be1710`
+
 ## 1.9.5 · 2026-12-11
 
 Assistant pas à pas : sous-catégories dépliables et paramètres en dalles alternées.
