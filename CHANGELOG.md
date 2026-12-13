@@ -1,5 +1,11 @@
 # Versions de RE:ARM
 
+## 1.13.1 · 2026-12-13
+
+Corrections des rates Betaflight
+
+SHA-256 de l'APK : `1e9db47dc135fb7f7ffe5ab4168399245c861d64df76a459cd7242c4197cb357`
+
 ## 1.13.0 · 2026-12-13
 
 Nouveauté : analyse des télémétries MAVLink (.tlog et .rlog)

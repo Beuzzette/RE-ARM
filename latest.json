@@ -1,25 +1,25 @@
 {
-  "version": "1.13.0",
+  "version": "1.13.1",
   "date": "2026-12-13",
-  "notes": "Nouveauté : analyse des télémétries MAVLink (.tlog et .rlog)",
+  "notes": "Corrections des rates Betaflight",
   "apk": "RE-ARM.apk",
-  "size": 9094382,
-  "sha256": "ab830598b2d027f30398f646a304ccc70ba212f9cb0ecd4c156ee4888a087ef4",
+  "size": 9095354,
+  "sha256": "1e9db47dc135fb7f7ffe5ab4168399245c861d64df76a459cd7242c4197cb357",
   "desktop": {
     "win-x64": {
-      "file": "RE-ARM-Setup-1.13.0.exe",
-      "size": 127918984,
-      "sha256": "9e22878123a28490bde706fcdc69f1de551fca28c0e36c65de9a9a1098321a21"
+      "file": "RE-ARM-Setup-1.13.1.exe",
+      "size": 127920152,
+      "sha256": "a8c4ccd217176a04410809170338ff2ce5860b3a657545b00c9f88b1519286dd"
     },
     "linux-arm64": {
-      "file": "RE-ARM-1.13.0-arm64.AppImage",
-      "size": 134629953,
-      "sha256": "2fa2acb432a7d108fe04b08dda3a3df7883655d665aa71eed229e35409e2e260"
+      "file": "RE-ARM-1.13.1-arm64.AppImage",
+      "size": 134626110,
+      "sha256": "ad0cc905bd5db32c54ea330778888adf242b1cc1052f7e25ef4fe402236479a6"
     },
     "linux-x64": {
-      "file": "RE-ARM-1.13.0-x86_64.AppImage",
-      "size": 133562647,
-      "sha256": "88e1da527406ccddd9dbaf73f5b3d59bd6a001b95e4fb5c2e355af9dbf177a7a"
+      "file": "RE-ARM-1.13.1-x86_64.AppImage",
+      "size": 133562927,
+      "sha256": "6016fcc83d6d404130c82978d678f5f51074b8b45ba84f50c4a23e1a35ddae3b"
     }
   }
 }
