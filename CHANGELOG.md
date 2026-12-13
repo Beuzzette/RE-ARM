@@ -1,5 +1,11 @@
 # Versions de RE:ARM
 
+## 1.12.1 · 2026-12-13
+
+Nouveau : assistant pas à pas Betaflight dans « Paramétrer le drone ».
+
+SHA-256 de l'APK : `c221d5c2ab171d1c72cec37c762a9b37b7c9af36471bad4305c3607160001cbd`
+
 ## 1.12.0 · 2026-12-13
 
 Nouveau : configuration Betaflight dans « Paramétrer le drone ».
