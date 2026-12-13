@@ -1,25 +1,25 @@
 {
-  "version": "1.12.1",
+  "version": "1.12.2",
   "date": "2026-12-13",
-  "notes": "Nouveau : assistant pas à pas Betaflight dans « Paramétrer le drone ».",
+  "notes": "Configuration Betaflight : versions récentes.",
   "apk": "RE-ARM.apk",
-  "size": 9087626,
-  "sha256": "c221d5c2ab171d1c72cec37c762a9b37b7c9af36471bad4305c3607160001cbd",
+  "size": 9088338,
+  "sha256": "9948909bf00b8f1bea68bad3ce28d4144c08176631188cc096f2725ff2eafb30",
   "desktop": {
     "win-x64": {
-      "file": "RE-ARM-Setup-1.12.1.exe",
-      "size": 127912106,
-      "sha256": "7404e8530ce7f8964620df1375eb91143144949c96592d3c1fb10a12316e9720"
+      "file": "RE-ARM-Setup-1.12.2.exe",
+      "size": 127913441,
+      "sha256": "990e9528cbe84e073115327a6f3c2d57e6d640a3e4646bdcae1071e9620dc9ca"
     },
     "linux-arm64": {
-      "file": "RE-ARM-1.12.1-arm64.AppImage",
-      "size": 134626333,
-      "sha256": "568867b849db856fd72b39de22a2f4528ce6e49c70b9fc5d4d7f10750a0729b1"
+      "file": "RE-ARM-1.12.2-arm64.AppImage",
+      "size": 134630306,
+      "sha256": "bb29ac341d905e5f1b38f55e0c44c31594f07d7317bc6cd379a12fe0be8936a1"
     },
     "linux-x64": {
-      "file": "RE-ARM-1.12.1-x86_64.AppImage",
-      "size": 133558978,
-      "sha256": "205ae181278ec0d9a99e1354c4b6095ef3a283e6ecdaf60df0fa78dd7a46db7e"
+      "file": "RE-ARM-1.12.2-x86_64.AppImage",
+      "size": 133563011,
+      "sha256": "0033e28337059b2870ef3522032b2f8a06fc0d00d25eccb0044e63c576bdc892"
     }
   }
 }
