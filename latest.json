@@ -1,25 +1,25 @@
 {
-  "version": "1.11.0",
+  "version": "1.11.1",
   "date": "2026-12-13",
-  "notes": "Nouvelle page Rates : courbes de tes rates, usage réel du manche en vol, conseils, modification des rates avec commandes CLI, équivalences entre types et courbe des gaz. Onglet Moteurs renommé PID.",
+  "notes": "Page Rates : prise en charge d'ArduCopter et d'ArduPlane (mode Acro).",
   "apk": "RE-ARM.apk",
-  "size": 9068974,
-  "sha256": "a03b749a2e2fe1299f6a94a64d32cd6bcce2d89ca21720df3300ba72d3217fda",
+  "size": 9071074,
+  "sha256": "40f178be6b77d3379815820706c3cd01ac2279674a9c7d87547669fe41dc4ce3",
   "desktop": {
     "win-x64": {
-      "file": "RE-ARM-Setup-1.11.0.exe",
-      "size": 127899872,
-      "sha256": "9b157d4fae2bbe77ba930e1a75a0f96d75c5a6cbd95477065259f931cd1331fa"
+      "file": "RE-ARM-Setup-1.11.1.exe",
+      "size": 127902308,
+      "sha256": "07c111a02209abbeb466bddf9c195c0394f0cda8fff65bd015969fb5a20abd2b"
     },
     "linux-arm64": {
-      "file": "RE-ARM-1.11.0-arm64.AppImage",
-      "size": 134581036,
-      "sha256": "12aa341bd77df37eeb1a44263ec0f87ebde6dc41e35f3250770aa22d645f9ccf"
+      "file": "RE-ARM-1.11.1-arm64.AppImage",
+      "size": 134585237,
+      "sha256": "f317fddcf1e6668a5b257499ac96885dd031be88aa3be054a48748044abfbd3d"
     },
     "linux-x64": {
-      "file": "RE-ARM-1.11.0-x86_64.AppImage",
-      "size": 133513800,
-      "sha256": "3b0e3634978496af5d150ac8e7f47daaba5301423abb47cdce4ea0807acb3307"
+      "file": "RE-ARM-1.11.1-x86_64.AppImage",
+      "size": 133517923,
+      "sha256": "30406f537a4d5d04f913236bf454d41cae14bdec3d58dd7fcf1f24342be3bfdd"
     }
   }
 }

@@ -1,5 +1,11 @@
 # Versions de RE:ARM
 
+## 1.11.1 · 2026-12-13
+
+Page Rates : prise en charge d'ArduCopter et d'ArduPlane (mode Acro).
+
+SHA-256 de l'APK : `40f178be6b77d3379815820706c3cd01ac2279674a9c7d87547669fe41dc4ce3`
+
 ## 1.11.0 · 2026-12-13
 
 Nouvelle page Rates : courbes de tes rates, usage réel du manche en vol, conseils, modification des rates avec commandes CLI, équivalences entre types et courbe des gaz. Onglet Moteurs renommé PID.
