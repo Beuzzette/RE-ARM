@@ -1,25 +1,25 @@
 {
-  "version": "1.10.0",
+  "version": "1.10.1",
   "date": "2026-12-13",
-  "notes": "Fichiers à plusieurs vols : liste des vols, essais courts (armement au sol, mode tortue) masqués et écartés de la synthèse. Réglages PID suggérés d'après l'ensemble des vols. Dépassement fiable sur les petits drones.",
+  "notes": "Liste des vols : tri par temps de vol, une seule progression au chargement. Préset BF et réglages PID plus fiables : analyse sur tous les vols, valeurs lues dans le log, vivacité jugée sur les coups de manche francs. Flèches sur les onglets qui défilent.",
   "apk": "RE-ARM.apk",
-  "size": 9058558,
-  "sha256": "5d9d8a9ece1e5cf1d7916cdceaef210b3e782b897e1db10bc6e7005c013cd731",
+  "size": 9061070,
+  "sha256": "2798a953f2aad64cea472a5efed4c0e7c878b33d8c19c8b04527d47bf76a31c6",
   "desktop": {
     "win-x64": {
-      "file": "RE-ARM-Setup-1.10.0.exe",
-      "size": 127894184,
-      "sha256": "31610567912cc6e45fb0c7ec85ac758dd123c4a6d213342d5577fe9bca43f28f"
+      "file": "RE-ARM-Setup-1.10.1.exe",
+      "size": 127895199,
+      "sha256": "e74a1bd7d9ba271c576531a9c436aa1e72cc9964ecb0911c57e38c9212b8f47b"
     },
     "linux-arm64": {
-      "file": "RE-ARM-1.10.0-arm64.AppImage",
-      "size": 134593332,
-      "sha256": "8b849fcb6a4d3e1203b623c80e8d84d9c4be33e0de515817f7dd3ef6766890b8"
+      "file": "RE-ARM-1.10.1-arm64.AppImage",
+      "size": 134588899,
+      "sha256": "db850568e24f641ccf4adfe868ba777d7adbb77fd5c1e1e0e586fb1589f42c93"
     },
     "linux-x64": {
-      "file": "RE-ARM-1.10.0-x86_64.AppImage",
-      "size": 133525994,
-      "sha256": "41c54c492629c640176d44d76b78a8a249b8f93ce06baf721237a43c2f438fcb"
+      "file": "RE-ARM-1.10.1-x86_64.AppImage",
+      "size": 133521561,
+      "sha256": "48896efa7b2f538588d96ea5ddb77f71c6e9e0413608469b75654d7d31c5a54b"
     }
   }
 }

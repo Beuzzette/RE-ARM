@@ -1,5 +1,11 @@
 # Versions de RE:ARM
 
+## 1.10.1 · 2026-12-13
+
+Liste des vols : tri par temps de vol, une seule progression au chargement. Préset BF et réglages PID plus fiables : analyse sur tous les vols, valeurs lues dans le log, vivacité jugée sur les coups de manche francs. Flèches sur les onglets qui défilent.
+
+SHA-256 de l'APK : `2798a953f2aad64cea472a5efed4c0e7c878b33d8c19c8b04527d47bf76a31c6`
+
 ## 1.10.0 · 2026-12-13
 
 Fichiers à plusieurs vols : liste des vols, essais courts (armement au sol, mode tortue) masqués et écartés de la synthèse. Réglages PID suggérés d'après l'ensemble des vols. Dépassement fiable sur les petits drones.
