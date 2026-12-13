@@ -1,25 +1,25 @@
 {
-  "version": "1.9.6",
-  "date": "2026-12-12",
-  "notes": "Vol 3D : accélérations min et max dans le récapitulatif ; sur téléphone, récapitulatif accessible et chiffres clés sur la carte.",
+  "version": "1.10.0",
+  "date": "2026-12-13",
+  "notes": "Fichiers à plusieurs vols : liste des vols, essais courts (armement au sol, mode tortue) masqués et écartés de la synthèse. Réglages PID suggérés d'après l'ensemble des vols. Dépassement fiable sur les petits drones.",
   "apk": "RE-ARM.apk",
-  "size": 9053162,
-  "sha256": "79d3174ce73bcaa85dbde8d0f43433e5f870450c853a912cac35389795be1710",
+  "size": 9058558,
+  "sha256": "5d9d8a9ece1e5cf1d7916cdceaef210b3e782b897e1db10bc6e7005c013cd731",
   "desktop": {
     "win-x64": {
-      "file": "RE-ARM-Setup-1.9.6.exe",
-      "size": 127890277,
-      "sha256": "f2c5373308280e984a4019758e6e9784fcff7ab4e96b6f78215d2445bc22c3e2"
+      "file": "RE-ARM-Setup-1.10.0.exe",
+      "size": 127894184,
+      "sha256": "31610567912cc6e45fb0c7ec85ac758dd123c4a6d213342d5577fe9bca43f28f"
     },
     "linux-arm64": {
-      "file": "RE-ARM-1.9.6-arm64.AppImage",
-      "size": 134584823,
-      "sha256": "d4c26b1b22b7bb90da4e1410b7096def45d86cf7dae95c247aa426c7a848c578"
+      "file": "RE-ARM-1.10.0-arm64.AppImage",
+      "size": 134593332,
+      "sha256": "8b849fcb6a4d3e1203b623c80e8d84d9c4be33e0de515817f7dd3ef6766890b8"
     },
     "linux-x64": {
-      "file": "RE-ARM-1.9.6-x86_64.AppImage",
-      "size": 133517549,
-      "sha256": "7df94b7f4c7b180a57f93b27d986205c95e46c81f2795abec40048c30eb38e87"
+      "file": "RE-ARM-1.10.0-x86_64.AppImage",
+      "size": 133525994,
+      "sha256": "41c54c492629c640176d44d76b78a8a249b8f93ce06baf721237a43c2f438fcb"
     }
   }
 }

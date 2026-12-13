@@ -1,5 +1,11 @@
 # Versions de RE:ARM
 
+## 1.10.0 · 2026-12-13
+
+Fichiers à plusieurs vols : liste des vols, essais courts (armement au sol, mode tortue) masqués et écartés de la synthèse. Réglages PID suggérés d'après l'ensemble des vols. Dépassement fiable sur les petits drones.
+
+SHA-256 de l'APK : `5d9d8a9ece1e5cf1d7916cdceaef210b3e782b897e1db10bc6e7005c013cd731`
+
 ## 1.9.6 · 2026-12-12
 
 Vol 3D : accélérations min et max dans le récapitulatif ; sur téléphone, récapitulatif accessible et chiffres clés sur la carte.
