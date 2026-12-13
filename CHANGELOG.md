@@ -1,5 +1,11 @@
 # Versions de RE:ARM
 
+## 1.10.2 · 2026-12-13
+
+Menu réorganisé : Analyse de log en premier. Un log s'ouvre sur l'analyse du vol. Bouton pour remonter en haut des pages. Titres des statistiques du Vol 3D plus lisibles.
+
+SHA-256 de l'APK : `88708dc5a4fcd62e05ea6bc122d348a2b57add1e66114dfad3bfd706623ab2f5`
+
 ## 1.10.1 · 2026-12-13
 
 Liste des vols : tri par temps de vol, une seule progression au chargement. Préset BF et réglages PID plus fiables : analyse sur tous les vols, valeurs lues dans le log, vivacité jugée sur les coups de manche francs. Flèches sur les onglets qui défilent.

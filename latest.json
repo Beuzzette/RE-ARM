@@ -1,25 +1,25 @@
 {
-  "version": "1.10.1",
+  "version": "1.10.2",
   "date": "2026-12-13",
-  "notes": "Liste des vols : tri par temps de vol, une seule progression au chargement. Préset BF et réglages PID plus fiables : analyse sur tous les vols, valeurs lues dans le log, vivacité jugée sur les coups de manche francs. Flèches sur les onglets qui défilent.",
+  "notes": "Menu réorganisé : Analyse de log en premier. Un log s'ouvre sur l'analyse du vol. Bouton pour remonter en haut des pages. Titres des statistiques du Vol 3D plus lisibles.",
   "apk": "RE-ARM.apk",
-  "size": 9061070,
-  "sha256": "2798a953f2aad64cea472a5efed4c0e7c878b33d8c19c8b04527d47bf76a31c6",
+  "size": 9061382,
+  "sha256": "88708dc5a4fcd62e05ea6bc122d348a2b57add1e66114dfad3bfd706623ab2f5",
   "desktop": {
     "win-x64": {
-      "file": "RE-ARM-Setup-1.10.1.exe",
-      "size": 127895199,
-      "sha256": "e74a1bd7d9ba271c576531a9c436aa1e72cc9964ecb0911c57e38c9212b8f47b"
+      "file": "RE-ARM-Setup-1.10.2.exe",
+      "size": 127894700,
+      "sha256": "bf6e2b2f5cb936579710142d02e87169674927b643b87298cc3e102116e6a21d"
     },
     "linux-arm64": {
-      "file": "RE-ARM-1.10.1-arm64.AppImage",
-      "size": 134588899,
-      "sha256": "db850568e24f641ccf4adfe868ba777d7adbb77fd5c1e1e0e586fb1589f42c93"
+      "file": "RE-ARM-1.10.2-arm64.AppImage",
+      "size": 134585217,
+      "sha256": "b5474051f830efb32a688ac8e72e602ab3176c01aa73c724a321d7fdb408a529"
     },
     "linux-x64": {
-      "file": "RE-ARM-1.10.1-x86_64.AppImage",
-      "size": 133521561,
-      "sha256": "48896efa7b2f538588d96ea5ddb77f71c6e9e0413608469b75654d7d31c5a54b"
+      "file": "RE-ARM-1.10.2-x86_64.AppImage",
+      "size": 133517922,
+      "sha256": "d83f3077d0375d3bc94d7fc51fc48e01c788e32a1db45ccbed86cfa5144fd2b8"
     }
   }
 }
