@@ -1,5 +1,11 @@
 # Versions de RE:ARM
 
+## 1.11.0 · 2026-12-13
+
+Nouvelle page Rates : courbes de tes rates, usage réel du manche en vol, conseils, modification des rates avec commandes CLI, équivalences entre types et courbe des gaz. Onglet Moteurs renommé PID.
+
+SHA-256 de l'APK : `a03b749a2e2fe1299f6a94a64d32cd6bcce2d89ca21720df3300ba72d3217fda`
+
 ## 1.10.2 · 2026-12-13
 
 Menu réorganisé : Analyse de log en premier. Un log s'ouvre sur l'analyse du vol. Bouton pour remonter en haut des pages. Titres des statistiques du Vol 3D plus lisibles.

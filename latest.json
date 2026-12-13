@@ -1,25 +1,25 @@
 {
-  "version": "1.10.2",
+  "version": "1.11.0",
   "date": "2026-12-13",
-  "notes": "Menu réorganisé : Analyse de log en premier. Un log s'ouvre sur l'analyse du vol. Bouton pour remonter en haut des pages. Titres des statistiques du Vol 3D plus lisibles.",
+  "notes": "Nouvelle page Rates : courbes de tes rates, usage réel du manche en vol, conseils, modification des rates avec commandes CLI, équivalences entre types et courbe des gaz. Onglet Moteurs renommé PID.",
   "apk": "RE-ARM.apk",
-  "size": 9061382,
-  "sha256": "88708dc5a4fcd62e05ea6bc122d348a2b57add1e66114dfad3bfd706623ab2f5",
+  "size": 9068974,
+  "sha256": "a03b749a2e2fe1299f6a94a64d32cd6bcce2d89ca21720df3300ba72d3217fda",
   "desktop": {
     "win-x64": {
-      "file": "RE-ARM-Setup-1.10.2.exe",
-      "size": 127894700,
-      "sha256": "bf6e2b2f5cb936579710142d02e87169674927b643b87298cc3e102116e6a21d"
+      "file": "RE-ARM-Setup-1.11.0.exe",
+      "size": 127899872,
+      "sha256": "9b157d4fae2bbe77ba930e1a75a0f96d75c5a6cbd95477065259f931cd1331fa"
     },
     "linux-arm64": {
-      "file": "RE-ARM-1.10.2-arm64.AppImage",
-      "size": 134585217,
-      "sha256": "b5474051f830efb32a688ac8e72e602ab3176c01aa73c724a321d7fdb408a529"
+      "file": "RE-ARM-1.11.0-arm64.AppImage",
+      "size": 134581036,
+      "sha256": "12aa341bd77df37eeb1a44263ec0f87ebde6dc41e35f3250770aa22d645f9ccf"
     },
     "linux-x64": {
-      "file": "RE-ARM-1.10.2-x86_64.AppImage",
-      "size": 133517922,
-      "sha256": "d83f3077d0375d3bc94d7fc51fc48e01c788e32a1db45ccbed86cfa5144fd2b8"
+      "file": "RE-ARM-1.11.0-x86_64.AppImage",
+      "size": 133513800,
+      "sha256": "3b0e3634978496af5d150ac8e7f47daaba5301423abb47cdce4ea0807acb3307"
     }
   }
 }
