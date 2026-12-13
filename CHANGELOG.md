@@ -1,5 +1,11 @@
 # Versions de RE:ARM
 
+## 1.12.0 · 2026-12-13
+
+Nouveau : configuration Betaflight dans « Paramétrer le drone ».
+
+SHA-256 de l'APK : `a588d62597a99707466dd503aeab58cf32aec5e89252febe691a60803eeeece0`
+
 ## 1.11.1 · 2026-12-13
 
 Page Rates : prise en charge d'ArduCopter et d'ArduPlane (mode Acro).

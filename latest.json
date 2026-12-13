@@ -1,25 +1,25 @@
 {
-  "version": "1.11.1",
+  "version": "1.12.0",
   "date": "2026-12-13",
-  "notes": "Page Rates : prise en charge d'ArduCopter et d'ArduPlane (mode Acro).",
+  "notes": "Nouveau : configuration Betaflight dans « Paramétrer le drone ».",
   "apk": "RE-ARM.apk",
-  "size": 9071074,
-  "sha256": "40f178be6b77d3379815820706c3cd01ac2279674a9c7d87547669fe41dc4ce3",
+  "size": 9078726,
+  "sha256": "a588d62597a99707466dd503aeab58cf32aec5e89252febe691a60803eeeece0",
   "desktop": {
     "win-x64": {
-      "file": "RE-ARM-Setup-1.11.1.exe",
-      "size": 127902308,
-      "sha256": "07c111a02209abbeb466bddf9c195c0394f0cda8fff65bd015969fb5a20abd2b"
+      "file": "RE-ARM-Setup-1.12.0.exe",
+      "size": 127905863,
+      "sha256": "2a8766950bc7c89ed8f0459a795dc7578b02173c03d12b4ab13058d9229b261e"
     },
     "linux-arm64": {
-      "file": "RE-ARM-1.11.1-arm64.AppImage",
-      "size": 134585237,
-      "sha256": "f317fddcf1e6668a5b257499ac96885dd031be88aa3be054a48748044abfbd3d"
+      "file": "RE-ARM-1.12.0-arm64.AppImage",
+      "size": 134593480,
+      "sha256": "bdea108f48df80055110537babf307879ac7f9b33888312397accf8e39208ace"
     },
     "linux-x64": {
-      "file": "RE-ARM-1.11.1-x86_64.AppImage",
-      "size": 133517923,
-      "sha256": "30406f537a4d5d04f913236bf454d41cae14bdec3d58dd7fcf1f24342be3bfdd"
+      "file": "RE-ARM-1.12.0-x86_64.AppImage",
+      "size": 133526206,
+      "sha256": "dd5eed55a79fd5953d2fdb429bc437e013e6a4d37526913813cc58e2900b4a6b"
     }
   }
 }
