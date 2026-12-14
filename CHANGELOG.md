@@ -1,5 +1,13 @@
 # Versions de RE:ARM
 
+## 1.16.5 · 2026-12-14
+
+Suppression de logs sur la FC en sélection multiple :
+- ArduPilot : coche plusieurs logs de la carte SD et supprime-les en une fois (tout supprimer si tout est coché). Refusé si le drone est armé.
+- Betaflight / INAV : nouveau bouton « Effacer la mémoire flash » (le firmware ne permet que l'effacement complet).
+
+SHA-256 de l'APK : `35de3e6cacd5cfbf92547d6d1bb476c78f1bcbe8f514d210aa4e6b59efefcb33`
+
 ## 1.16.4 · 2026-12-14
 
 « Mes drones » : sélection multiple pour supprimer plusieurs fichiers d'un coup (case à cocher par fichier, « tout sélectionner » par tableau, confirmation listant les fichiers et la taille totale).

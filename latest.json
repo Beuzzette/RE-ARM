@@ -1,25 +1,25 @@
 {
-  "version": "1.16.4",
+  "version": "1.16.5",
   "date": "2026-12-14",
-  "notes": "« Mes drones » : sélection multiple pour supprimer plusieurs fichiers d'un coup (case à cocher par fichier, « tout sélectionner » par tableau, confirmation listant les fichiers et la taille totale).",
+  "notes": "Suppression de logs sur la FC en sélection multiple :\n- ArduPilot : coche plusieurs logs de la carte SD et supprime-les en une fois (tout supprimer si tout est coché). Refusé si le drone est armé.\n- Betaflight / INAV : nouveau bouton « Effacer la mémoire flash » (le firmware ne permet que l'effacement complet).",
   "apk": "RE-ARM.apk",
-  "size": 9118950,
-  "sha256": "e654887f233ea5e120466c091698f919d25dbc08dd4349fe711b7e72127eb4fd",
+  "size": 9121322,
+  "sha256": "35de3e6cacd5cfbf92547d6d1bb476c78f1bcbe8f514d210aa4e6b59efefcb33",
   "desktop": {
     "win-x64": {
-      "file": "RE-ARM-Setup-1.16.4.exe",
-      "size": 127937959,
-      "sha256": "bcefec4ebef2d98db422a75151e607a6c0fb46b2ecf48ca6443d85bf53eb7029"
+      "file": "RE-ARM-Setup-1.16.5.exe",
+      "size": 127941178,
+      "sha256": "c997113b182dab9d86937fa21657a4ac9ca0dc105c0ec933d9150563f3763f1b"
     },
     "linux-arm64": {
-      "file": "RE-ARM-1.16.4-arm64.AppImage",
-      "size": 134634311,
-      "sha256": "e96281a7e5722269048640d86ec9b2160173cc691fa8216cc0501c44854e5eca"
+      "file": "RE-ARM-1.16.5-arm64.AppImage",
+      "size": 134633991,
+      "sha256": "b9f0e17fc0e074777c822e35f92ba07e1cd5a0802e6b123a147cd0259e60addc"
     },
     "linux-x64": {
-      "file": "RE-ARM-1.16.4-x86_64.AppImage",
-      "size": 133566994,
-      "sha256": "703d62a5ebcfd272161d4d63f51ccfed417b5125ea5ddc83314712ed9497c2fa"
+      "file": "RE-ARM-1.16.5-x86_64.AppImage",
+      "size": 133566689,
+      "sha256": "30bd8dceeabb5756f1850d550a2b25a21c6d11a54cb71031b52cee99aef5e977"
     }
   }
 }
