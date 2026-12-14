@@ -1,25 +1,25 @@
 {
-  "version": "1.17.0",
+  "version": "1.17.1",
   "date": "2026-12-14",
-  "notes": "Nouveau cockpit de télémétrie :\n- Horizon artificiel rond façon avion de ligne, avec échelle de roulis, rubans vitesse et altitude, vario et vecteur de trajectoire.\n- Cap sur une rose tournante, avec la direction du point de départ.\n- Distance et direction du point de départ en haut à gauche, chrono de vol, mode et armement en pastilles.\n- Alertes au-dessus du cap : messages du contrôleur, batterie faible, liaison faible, GPS perdu.\n- Mouvements fluides, même avec une liaison lente (backpack ELRS).\n- ArduPilot : le rythme de télémétrie s'adapte automatiquement à la liaison pour éviter la latence. Le débit reçu et le retard s'affichent dans le cockpit.",
+  "notes": "Correction : les notes de mise à jour défilent dans leur cadre au lieu de passer sous le bouton « Mettre à jour ».",
   "apk": "RE-ARM.apk",
-  "size": 9124486,
-  "sha256": "3256100efc75d07851ebe51a317b794db2a37e854c1952af392474a24bead010",
+  "size": 9124518,
+  "sha256": "51bc6dde329c35968389534702c2ce4014bfac2b9c47c4d9f4d5c4fc289657fe",
   "desktop": {
     "win-x64": {
-      "file": "RE-ARM-Setup-1.17.0.exe",
-      "size": 127943549,
-      "sha256": "8458ac6cb10556c7349ade4ffd13dae78b46690ee346ece70c4a450bea95e5d8"
+      "file": "RE-ARM-Setup-1.17.1.exe",
+      "size": 127943696,
+      "sha256": "c3420143e9ac524c7f66d71c02df973d0e5c3a95067423c4b07cd4832d450cc4"
     },
     "linux-arm64": {
-      "file": "RE-ARM-1.17.0-arm64.AppImage",
-      "size": 134646373,
-      "sha256": "81def7521fa06dc319b9fe62861d96ddf03e0986547f1944016041a651118ae4"
+      "file": "RE-ARM-1.17.1-arm64.AppImage",
+      "size": 134646559,
+      "sha256": "dd6b0e96350290a058726a053e3e48b02f796745b0dacc4d357554d252cca9e9"
     },
     "linux-x64": {
-      "file": "RE-ARM-1.17.0-x86_64.AppImage",
-      "size": 133579051,
-      "sha256": "e98d506461703790c610533b9acf43e61708ce0dc524ec4bc34fc8c17aad500c"
+      "file": "RE-ARM-1.17.1-x86_64.AppImage",
+      "size": 133579264,
+      "sha256": "a0760b770c268f1bb380820a4266fdad6620675200209ac1b5546cb0f104d21d"
     }
   }
 }

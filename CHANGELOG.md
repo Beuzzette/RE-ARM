@@ -1,5 +1,11 @@
 # Versions de RE:ARM
 
+## 1.17.1 · 2026-12-14
+
+Correction : les notes de mise à jour défilent dans leur cadre au lieu de passer sous le bouton « Mettre à jour ».
+
+SHA-256 de l'APK : `51bc6dde329c35968389534702c2ce4014bfac2b9c47c4d9f4d5c4fc289657fe`
+
 ## 1.17.0 · 2026-12-14
 
 Nouveau cockpit de télémétrie :
