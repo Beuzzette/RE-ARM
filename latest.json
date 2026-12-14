@@ -1,25 +1,25 @@
 {
-  "version": "1.16.5",
+  "version": "1.17.0",
   "date": "2026-12-14",
-  "notes": "Suppression de logs sur la FC en sélection multiple :\n- ArduPilot : coche plusieurs logs de la carte SD et supprime-les en une fois (tout supprimer si tout est coché). Refusé si le drone est armé.\n- Betaflight / INAV : nouveau bouton « Effacer la mémoire flash » (le firmware ne permet que l'effacement complet).",
+  "notes": "Nouveau cockpit de télémétrie :\n- Horizon artificiel rond façon avion de ligne, avec échelle de roulis, rubans vitesse et altitude, vario et vecteur de trajectoire.\n- Cap sur une rose tournante, avec la direction du point de départ.\n- Distance et direction du point de départ en haut à gauche, chrono de vol, mode et armement en pastilles.\n- Alertes au-dessus du cap : messages du contrôleur, batterie faible, liaison faible, GPS perdu.\n- Mouvements fluides, même avec une liaison lente (backpack ELRS).\n- ArduPilot : le rythme de télémétrie s'adapte automatiquement à la liaison pour éviter la latence. Le débit reçu et le retard s'affichent dans le cockpit.",
   "apk": "RE-ARM.apk",
-  "size": 9121322,
-  "sha256": "35de3e6cacd5cfbf92547d6d1bb476c78f1bcbe8f514d210aa4e6b59efefcb33",
+  "size": 9124486,
+  "sha256": "3256100efc75d07851ebe51a317b794db2a37e854c1952af392474a24bead010",
   "desktop": {
     "win-x64": {
-      "file": "RE-ARM-Setup-1.16.5.exe",
-      "size": 127941178,
-      "sha256": "c997113b182dab9d86937fa21657a4ac9ca0dc105c0ec933d9150563f3763f1b"
+      "file": "RE-ARM-Setup-1.17.0.exe",
+      "size": 127943549,
+      "sha256": "8458ac6cb10556c7349ade4ffd13dae78b46690ee346ece70c4a450bea95e5d8"
     },
     "linux-arm64": {
-      "file": "RE-ARM-1.16.5-arm64.AppImage",
-      "size": 134633991,
-      "sha256": "b9f0e17fc0e074777c822e35f92ba07e1cd5a0802e6b123a147cd0259e60addc"
+      "file": "RE-ARM-1.17.0-arm64.AppImage",
+      "size": 134646373,
+      "sha256": "81def7521fa06dc319b9fe62861d96ddf03e0986547f1944016041a651118ae4"
     },
     "linux-x64": {
-      "file": "RE-ARM-1.16.5-x86_64.AppImage",
-      "size": 133566689,
-      "sha256": "30bd8dceeabb5756f1850d550a2b25a21c6d11a54cb71031b52cee99aef5e977"
+      "file": "RE-ARM-1.17.0-x86_64.AppImage",
+      "size": 133579051,
+      "sha256": "e98d506461703790c610533b9acf43e61708ce0dc524ec4bc34fc8c17aad500c"
     }
   }
 }

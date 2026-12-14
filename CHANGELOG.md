@@ -1,5 +1,17 @@
 # Versions de RE:ARM
 
+## 1.17.0 · 2026-12-14
+
+Nouveau cockpit de télémétrie :
+- Horizon artificiel rond façon avion de ligne, avec échelle de roulis, rubans vitesse et altitude, vario et vecteur de trajectoire.
+- Cap sur une rose tournante, avec la direction du point de départ.
+- Distance et direction du point de départ en haut à gauche, chrono de vol, mode et armement en pastilles.
+- Alertes au-dessus du cap : messages du contrôleur, batterie faible, liaison faible, GPS perdu.
+- Mouvements fluides, même avec une liaison lente (backpack ELRS).
+- ArduPilot : le rythme de télémétrie s'adapte automatiquement à la liaison pour éviter la latence. Le débit reçu et le retard s'affichent dans le cockpit.
+
+SHA-256 de l'APK : `3256100efc75d07851ebe51a317b794db2a37e854c1952af392474a24bead010`
+
 ## 1.16.5 · 2026-12-14
 
 Suppression de logs sur la FC en sélection multiple :
