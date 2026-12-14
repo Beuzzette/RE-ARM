@@ -1,5 +1,11 @@
 # Versions de RE:ARM
 
+## 1.16.0 · 2026-12-14
+
+Nouvelle analyse du filtre notch harmonique ArduPilot (onglet Moteurs > Notch) : spectre du bruit gyro en vol, suivi du bruit moteur selon les gaz, efficacité du notch actuel et réglages INS_HNTCH proposés, à envoyer au drone. La version PC se télécharge désormais depuis le dépôt RE-ARM-Desktop.
+
+SHA-256 de l'APK : `2d0b30eda8214a26b845b336b4a6c2647758c35f1d2f6de2e682d2569a984f2e`
+
 ## 1.15.1 · 2026-12-14
 
 Nouveau : suppression des paramètres et des logs dans « Mes drones » (icône corbeille, avec confirmation).
