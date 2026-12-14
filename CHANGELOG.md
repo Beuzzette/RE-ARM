@@ -1,5 +1,11 @@
 # Versions de RE:ARM
 
+## 1.16.4 · 2026-12-14
+
+« Mes drones » : sélection multiple pour supprimer plusieurs fichiers d'un coup (case à cocher par fichier, « tout sélectionner » par tableau, confirmation listant les fichiers et la taille totale).
+
+SHA-256 de l'APK : `e654887f233ea5e120466c091698f919d25dbc08dd4349fe711b7e72127eb4fd`
+
 ## 1.16.3 · 2026-12-14
 
 Télémétrie : nouvel onglet « Vol » qui réunit la carte de navigation (en haut) et le cockpit (en bas) sur la même page, en portrait comme en paysage.
