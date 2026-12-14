@@ -1,25 +1,25 @@
 {
-  "version": "1.16.0",
+  "version": "1.16.1",
   "date": "2026-12-14",
-  "notes": "Nouvelle analyse du filtre notch harmonique ArduPilot (onglet Moteurs > Notch) : spectre du bruit gyro en vol, suivi du bruit moteur selon les gaz, efficacité du notch actuel et réglages INS_HNTCH proposés, à envoyer au drone. La version PC se télécharge désormais depuis le dépôt RE-ARM-Desktop.",
+  "notes": "Analyse par axe ArduPilot : nouvelle dalle « Réglages à modifier » qui indique précisément quels paramètres changer (PID ATC_RAT_*, Q_A_RAT_* ou RLL/PTCH/YAW_RATE_*, filtre gyro, filtre D) avec la valeur actuelle et la valeur proposée, à copier ou envoyer au drone. Le conseil de notch n'est plus affiché quand le log est trop lent pour être fiable.",
   "apk": "RE-ARM.apk",
-  "size": 9113742,
-  "sha256": "2d0b30eda8214a26b845b336b4a6c2647758c35f1d2f6de2e682d2569a984f2e",
+  "size": 9115702,
+  "sha256": "5fbaf32fe292704b63df999ac3761d4f6c1a3f0bebda97361e4d34bffe7b3611",
   "desktop": {
     "win-x64": {
-      "file": "RE-ARM-Setup-1.16.0.exe",
-      "size": 127933978,
-      "sha256": "3539289594246e5075bb4f6f9e00e6ee7f3432ffaeae9f9f701e50bb2eed33d1"
+      "file": "RE-ARM-Setup-1.16.1.exe",
+      "size": 127935935,
+      "sha256": "51063af757afb39581cbd3a133a252449600b256fdbef22689e79d72f37c58cc"
     },
     "linux-arm64": {
-      "file": "RE-ARM-1.16.0-arm64.AppImage",
-      "size": 134630600,
-      "sha256": "a526c9ce445dcac6c0099f4e491fb14a3ec2cd6cfb5c3fa97ea1cba114209d96"
+      "file": "RE-ARM-1.16.1-arm64.AppImage",
+      "size": 134638149,
+      "sha256": "9f712a1a3cef394ddf2743f79320ec79f235b429fbdfd0a5b8f3443e52a03491"
     },
     "linux-x64": {
-      "file": "RE-ARM-1.16.0-x86_64.AppImage",
-      "size": 133563269,
-      "sha256": "4203e3e6ece4553f64ca6524ed5df571a7caa0d76c605a88888c20a2f011ea54"
+      "file": "RE-ARM-1.16.1-x86_64.AppImage",
+      "size": 133570789,
+      "sha256": "bb8651daf224ebcc10c0c436938140a097a600ef60860ed22d4d5a3aaa931dff"
     }
   }
 }
