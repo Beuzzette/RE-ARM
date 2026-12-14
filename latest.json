@@ -1,25 +1,25 @@
 {
-  "version": "1.18.0",
+  "version": "1.18.1",
   "date": "2026-12-14",
-  "notes": "Retrouver le drone :",
+  "notes": "Correction : les notes de mise à jour sont repliées sur quelques lignes, avec « Afficher tout » pour les lire en entier. Le panneau de version ne dépasse plus de l'écran.",
   "apk": "RE-ARM.apk",
-  "size": 9125714,
-  "sha256": "0aa67332f64c3158aae33f661a1bff1ef27182fade2a22ea7375a8034307a0ef",
+  "size": 9125962,
+  "sha256": "e8473c2f6dce80295db49131002a24330ea8239e24802adbc6eb49997f28f442",
   "desktop": {
     "win-x64": {
-      "file": "RE-ARM-Setup-1.18.0.exe",
-      "size": 127944338,
-      "sha256": "a54f5f9ac6adb373ad48a03850117d6a27b433795c0444f84b41edfbcf0637cc"
+      "file": "RE-ARM-Setup-1.18.1.exe",
+      "size": 127944637,
+      "sha256": "37de8eccf0ca850defbf43865a6cb62df94260e55da64ee26d7cdef1453a4154"
     },
     "linux-arm64": {
-      "file": "RE-ARM-1.18.0-arm64.AppImage",
-      "size": 134650676,
-      "sha256": "05bd03b26b878c7352b348a123f34c2ca6b5dfe4468dcb2f3e1362f062f3b567"
+      "file": "RE-ARM-1.18.1-arm64.AppImage",
+      "size": 134654830,
+      "sha256": "5adad6f94feccae9d6be68a8eadc1cc010989c91a4c14db1ec5c62c4af17f372"
     },
     "linux-x64": {
-      "file": "RE-ARM-1.18.0-x86_64.AppImage",
-      "size": 133583354,
-      "sha256": "8ccbf4eadeeafd53c8c857f790592c70759c3dfc46eb59ec5a8933ad34eff400"
+      "file": "RE-ARM-1.18.1-x86_64.AppImage",
+      "size": 133587527,
+      "sha256": "5ecf699727d7065e88e9666ec0ac8e8584c48c7b699aa5065213338f2bb7a0b1"
     }
   }
 }
