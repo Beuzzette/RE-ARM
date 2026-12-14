@@ -1,5 +1,11 @@
 # Versions de RE:ARM
 
+## 1.18.0 · 2026-12-14
+
+Retrouver le drone :
+
+SHA-256 de l'APK : `0aa67332f64c3158aae33f661a1bff1ef27182fade2a22ea7375a8034307a0ef`
+
 ## 1.17.1 · 2026-12-14
 
 Correction : les notes de mise à jour défilent dans leur cadre au lieu de passer sous le bouton « Mettre à jour ».
