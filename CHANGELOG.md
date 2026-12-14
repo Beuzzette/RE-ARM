@@ -1,5 +1,11 @@
 # Versions de RE:ARM
 
+## 1.15.1 · 2026-12-14
+
+Nouveau : suppression des paramètres et des logs dans « Mes drones » (icône corbeille, avec confirmation).
+
+SHA-256 de l'APK : `0eb2a1174acf9e61703699c993085d02b897481c1d2e6082314453e70ab641ec`
+
 ## 1.15.0 · 2026-12-14
 
 Nouveau : choix de la radio (Boxer, TX16S, GX12) dans l'onglet Radio. Boxer : répartition d'usine des voies reprise sans modèle ouvert. ArduPilot → Radio : chaque voie garde la commande de la radio.

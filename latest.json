@@ -1,25 +1,25 @@
 {
-  "version": "1.15.0",
+  "version": "1.15.1",
   "date": "2026-12-14",
-  "notes": "Nouveau : choix de la radio (Boxer, TX16S, GX12) dans l'onglet Radio. Boxer : répartition d'usine des voies reprise sans modèle ouvert. ArduPilot → Radio : chaque voie garde la commande de la radio.",
+  "notes": "Nouveau : suppression des paramètres et des logs dans « Mes drones » (icône corbeille, avec confirmation).",
   "apk": "RE-ARM.apk",
-  "size": 9101514,
-  "sha256": "09f9fccd55fb4e4b2f4ea54a0e365da9d268c23b0b5d97f2922bad81263df3f4",
+  "size": 9102062,
+  "sha256": "0eb2a1174acf9e61703699c993085d02b897481c1d2e6082314453e70ab641ec",
   "desktop": {
     "win-x64": {
-      "file": "RE-ARM-Setup-1.15.0.exe",
-      "size": 127925500,
-      "sha256": "0f2c2707b734fb90893dd1417fa82dad31316c77c5bfd3d10b13e771e3e04d40"
+      "file": "RE-ARM-Setup-1.15.1.exe",
+      "size": 127926297,
+      "sha256": "ea053e340287a0c760a765e5ad2cb0e2b51f7788df2839c73969bca470ad8c9c"
     },
     "linux-arm64": {
-      "file": "RE-ARM-1.15.0-arm64.AppImage",
-      "size": 134622036,
-      "sha256": "a3431cfd9534360ca89df6d1711b57167db0be5a109d70b2c3d107183c89b1ad"
+      "file": "RE-ARM-1.15.1-arm64.AppImage",
+      "size": 134622332,
+      "sha256": "ef37f0982439935b64dd803026fc06a1b908b2a60bbf9141167634ff305395dc"
     },
     "linux-x64": {
-      "file": "RE-ARM-1.15.0-x86_64.AppImage",
-      "size": 133554743,
-      "sha256": "42e49079f13ffbbdf43a5a148f0e76dc12f6e1be2f06892bbfda74f54c8dca54"
+      "file": "RE-ARM-1.15.1-x86_64.AppImage",
+      "size": 133555015,
+      "sha256": "e314d4c01788ee5f7dae58ae9cc1eaa46fc2d784f1450806d31be9cab4395718"
     }
   }
 }
