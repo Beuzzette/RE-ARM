@@ -1,25 +1,25 @@
 {
-  "version": "1.16.2",
+  "version": "1.16.3",
   "date": "2026-12-14",
-  "notes": "Écran « Retrouver mon drone » : position aussi en MGRS ; cap et distance affichés seulement une fois le GPS du téléphone calibré et fiable (bouton « Afficher quand même ») ; nombre de satellites captés par le téléphone dans un coin de l'écran. Nouveau : détection de crash pendant la télémétrie (liaison perdue en vol, désarmement en l'air, drone retourné, message de crash du contrôleur) : bascule automatique sur « Retrouver », alerte et vibration.",
+  "notes": "Télémétrie : nouvel onglet « Vol » qui réunit la carte de navigation (en haut) et le cockpit (en bas) sur la même page, en portrait comme en paysage.",
   "apk": "RE-ARM.apk",
-  "size": 9118274,
-  "sha256": "cd794b174269c07e823b4b598a1da9aaf0f0d880b0b08836249f0f7782724324",
+  "size": 9118370,
+  "sha256": "aa0bdde0f6e00630d589d879bd77d18d164701859409d0888097bd5609541450",
   "desktop": {
     "win-x64": {
-      "file": "RE-ARM-Setup-1.16.2.exe",
-      "size": 127937066,
-      "sha256": "0db19be77f689171a0876954dd523b6e8500337a019cff8585cb332cb573bd55"
+      "file": "RE-ARM-Setup-1.16.3.exe",
+      "size": 127937224,
+      "sha256": "648aabe275587e993e287c93c5a9e5411e3a6f06abb05e251503e77455d60ce2"
     },
     "linux-arm64": {
-      "file": "RE-ARM-1.16.2-arm64.AppImage",
-      "size": 134638647,
-      "sha256": "c01de7a0087512e684d0dbb06d6677e2abe33ac0c487d3adca806ed9cbafbbf5"
+      "file": "RE-ARM-1.16.3-arm64.AppImage",
+      "size": 134634244,
+      "sha256": "c941c9b26358da88682a13969d725ccf43cf09b8a6f6ba781262150b5adef5c7"
     },
     "linux-x64": {
-      "file": "RE-ARM-1.16.2-x86_64.AppImage",
-      "size": 133571360,
-      "sha256": "9c0e74c8607e4b73def29282cf8efcd5a83e1492473efea639aeacbdca59a7c2"
+      "file": "RE-ARM-1.16.3-x86_64.AppImage",
+      "size": 133570976,
+      "sha256": "a22917a78776ddc846a9dbe836173b78ac2bc79b1313e500cb289f7ff78986c1"
     }
   }
 }

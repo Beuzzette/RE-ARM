@@ -1,5 +1,11 @@
 # Versions de RE:ARM
 
+## 1.16.3 · 2026-12-14
+
+Télémétrie : nouvel onglet « Vol » qui réunit la carte de navigation (en haut) et le cockpit (en bas) sur la même page, en portrait comme en paysage.
+
+SHA-256 de l'APK : `aa0bdde0f6e00630d589d879bd77d18d164701859409d0888097bd5609541450`
+
 ## 1.16.2 · 2026-12-14
 
 Écran « Retrouver mon drone » : position aussi en MGRS ; cap et distance affichés seulement une fois le GPS du téléphone calibré et fiable (bouton « Afficher quand même ») ; nombre de satellites captés par le téléphone dans un coin de l'écran. Nouveau : détection de crash pendant la télémétrie (liaison perdue en vol, désarmement en l'air, drone retourné, message de crash du contrôleur) : bascule automatique sur « Retrouver », alerte et vibration.
