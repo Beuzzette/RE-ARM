@@ -1,25 +1,25 @@
 {
-  "version": "1.16.1",
+  "version": "1.16.2",
   "date": "2026-12-14",
-  "notes": "Analyse par axe ArduPilot : nouvelle dalle « Réglages à modifier » qui indique précisément quels paramètres changer (PID ATC_RAT_*, Q_A_RAT_* ou RLL/PTCH/YAW_RATE_*, filtre gyro, filtre D) avec la valeur actuelle et la valeur proposée, à copier ou envoyer au drone. Le conseil de notch n'est plus affiché quand le log est trop lent pour être fiable.",
+  "notes": "Écran « Retrouver mon drone » : position aussi en MGRS ; cap et distance affichés seulement une fois le GPS du téléphone calibré et fiable (bouton « Afficher quand même ») ; nombre de satellites captés par le téléphone dans un coin de l'écran. Nouveau : détection de crash pendant la télémétrie (liaison perdue en vol, désarmement en l'air, drone retourné, message de crash du contrôleur) : bascule automatique sur « Retrouver », alerte et vibration.",
   "apk": "RE-ARM.apk",
-  "size": 9115702,
-  "sha256": "5fbaf32fe292704b63df999ac3761d4f6c1a3f0bebda97361e4d34bffe7b3611",
+  "size": 9118274,
+  "sha256": "cd794b174269c07e823b4b598a1da9aaf0f0d880b0b08836249f0f7782724324",
   "desktop": {
     "win-x64": {
-      "file": "RE-ARM-Setup-1.16.1.exe",
-      "size": 127935935,
-      "sha256": "51063af757afb39581cbd3a133a252449600b256fdbef22689e79d72f37c58cc"
+      "file": "RE-ARM-Setup-1.16.2.exe",
+      "size": 127937066,
+      "sha256": "0db19be77f689171a0876954dd523b6e8500337a019cff8585cb332cb573bd55"
     },
     "linux-arm64": {
-      "file": "RE-ARM-1.16.1-arm64.AppImage",
-      "size": 134638149,
-      "sha256": "9f712a1a3cef394ddf2743f79320ec79f235b429fbdfd0a5b8f3443e52a03491"
+      "file": "RE-ARM-1.16.2-arm64.AppImage",
+      "size": 134638647,
+      "sha256": "c01de7a0087512e684d0dbb06d6677e2abe33ac0c487d3adca806ed9cbafbbf5"
     },
     "linux-x64": {
-      "file": "RE-ARM-1.16.1-x86_64.AppImage",
-      "size": 133570789,
-      "sha256": "bb8651daf224ebcc10c0c436938140a097a600ef60860ed22d4d5a3aaa931dff"
+      "file": "RE-ARM-1.16.2-x86_64.AppImage",
+      "size": 133571360,
+      "sha256": "9c0e74c8607e4b73def29282cf8efcd5a83e1492473efea639aeacbdca59a7c2"
     }
   }
 }

@@ -1,5 +1,11 @@
 # Versions de RE:ARM
 
+## 1.16.2 · 2026-12-14
+
+Écran « Retrouver mon drone » : position aussi en MGRS ; cap et distance affichés seulement une fois le GPS du téléphone calibré et fiable (bouton « Afficher quand même ») ; nombre de satellites captés par le téléphone dans un coin de l'écran. Nouveau : détection de crash pendant la télémétrie (liaison perdue en vol, désarmement en l'air, drone retourné, message de crash du contrôleur) : bascule automatique sur « Retrouver », alerte et vibration.
+
+SHA-256 de l'APK : `cd794b174269c07e823b4b598a1da9aaf0f0d880b0b08836249f0f7782724324`
+
 ## 1.16.1 · 2026-12-14
 
 Analyse par axe ArduPilot : nouvelle dalle « Réglages à modifier » qui indique précisément quels paramètres changer (PID ATC_RAT_*, Q_A_RAT_* ou RLL/PTCH/YAW_RATE_*, filtre gyro, filtre D) avec la valeur actuelle et la valeur proposée, à copier ou envoyer au drone. Le conseil de notch n'est plus affiché quand le log est trop lent pour être fiable.
