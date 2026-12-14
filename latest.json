@@ -1,25 +1,25 @@
 {
-  "version": "1.14.0",
+  "version": "1.15.0",
   "date": "2026-12-14",
-  "notes": "Nouveau : la connexion au drone reste ouverte quand on ferme le panneau, et les paramètres ArduPilot déjà lus s'ouvrent immédiatement.",
+  "notes": "Nouveau : choix de la radio (Boxer, TX16S, GX12) dans l'onglet Radio. Boxer : répartition d'usine des voies reprise sans modèle ouvert. ArduPilot → Radio : chaque voie garde la commande de la radio.",
   "apk": "RE-ARM.apk",
-  "size": 9098366,
-  "sha256": "f7cfe16454c658a56c2a8b7bb663bb43ba23545aa77ee6b0f9e26c691ffcd7fd",
+  "size": 9101514,
+  "sha256": "09f9fccd55fb4e4b2f4ea54a0e365da9d268c23b0b5d97f2922bad81263df3f4",
   "desktop": {
     "win-x64": {
-      "file": "RE-ARM-Setup-1.14.0.exe",
-      "size": 127923734,
-      "sha256": "d4d65a3efb322387a203bc164b1431b902215148f9870e65c87e6cbb8f474405"
+      "file": "RE-ARM-Setup-1.15.0.exe",
+      "size": 127925500,
+      "sha256": "0f2c2707b734fb90893dd1417fa82dad31316c77c5bfd3d10b13e771e3e04d40"
     },
     "linux-arm64": {
-      "file": "RE-ARM-1.14.0-arm64.AppImage",
-      "size": 134630244,
-      "sha256": "8d422590f3b8e97926381ab64352c384947e84201820f68b2ac1aaa05ca44763"
+      "file": "RE-ARM-1.15.0-arm64.AppImage",
+      "size": 134622036,
+      "sha256": "a3431cfd9534360ca89df6d1711b57167db0be5a109d70b2c3d107183c89b1ad"
     },
     "linux-x64": {
-      "file": "RE-ARM-1.14.0-x86_64.AppImage",
-      "size": 133566982,
-      "sha256": "9687032b42a2ac8ea72d6e02b001ae7d34001363523f18ecbb039734836126af"
+      "file": "RE-ARM-1.15.0-x86_64.AppImage",
+      "size": 133554743,
+      "sha256": "42e49079f13ffbbdf43a5a148f0e76dc12f6e1be2f06892bbfda74f54c8dca54"
     }
   }
 }

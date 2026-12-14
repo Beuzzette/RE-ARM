@@ -1,5 +1,11 @@
 # Versions de RE:ARM
 
+## 1.15.0 · 2026-12-14
+
+Nouveau : choix de la radio (Boxer, TX16S, GX12) dans l'onglet Radio. Boxer : répartition d'usine des voies reprise sans modèle ouvert. ArduPilot → Radio : chaque voie garde la commande de la radio.
+
+SHA-256 de l'APK : `09f9fccd55fb4e4b2f4ea54a0e365da9d268c23b0b5d97f2922bad81263df3f4`
+
 ## 1.14.0 · 2026-12-14
 
 Nouveau : la connexion au drone reste ouverte quand on ferme le panneau, et les paramètres ArduPilot déjà lus s'ouvrent immédiatement.
