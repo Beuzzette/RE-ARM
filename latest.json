@@ -1,25 +1,25 @@
 {
-  "version": "1.13.1",
-  "date": "2026-12-13",
-  "notes": "Corrections des rates Betaflight",
+  "version": "1.14.0",
+  "date": "2026-12-14",
+  "notes": "Nouveau : la connexion au drone reste ouverte quand on ferme le panneau, et les paramètres ArduPilot déjà lus s'ouvrent immédiatement.",
   "apk": "RE-ARM.apk",
-  "size": 9095354,
-  "sha256": "1e9db47dc135fb7f7ffe5ab4168399245c861d64df76a459cd7242c4197cb357",
+  "size": 9098366,
+  "sha256": "f7cfe16454c658a56c2a8b7bb663bb43ba23545aa77ee6b0f9e26c691ffcd7fd",
   "desktop": {
     "win-x64": {
-      "file": "RE-ARM-Setup-1.13.1.exe",
-      "size": 127920152,
-      "sha256": "a8c4ccd217176a04410809170338ff2ce5860b3a657545b00c9f88b1519286dd"
+      "file": "RE-ARM-Setup-1.14.0.exe",
+      "size": 127923734,
+      "sha256": "d4d65a3efb322387a203bc164b1431b902215148f9870e65c87e6cbb8f474405"
     },
     "linux-arm64": {
-      "file": "RE-ARM-1.13.1-arm64.AppImage",
-      "size": 134626110,
-      "sha256": "ad0cc905bd5db32c54ea330778888adf242b1cc1052f7e25ef4fe402236479a6"
+      "file": "RE-ARM-1.14.0-arm64.AppImage",
+      "size": 134630244,
+      "sha256": "8d422590f3b8e97926381ab64352c384947e84201820f68b2ac1aaa05ca44763"
     },
     "linux-x64": {
-      "file": "RE-ARM-1.13.1-x86_64.AppImage",
-      "size": 133562927,
-      "sha256": "6016fcc83d6d404130c82978d678f5f51074b8b45ba84f50c4a23e1a35ddae3b"
+      "file": "RE-ARM-1.14.0-x86_64.AppImage",
+      "size": 133566982,
+      "sha256": "9687032b42a2ac8ea72d6e02b001ae7d34001363523f18ecbb039734836126af"
     }
   }
 }

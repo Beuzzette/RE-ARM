@@ -1,5 +1,11 @@
 # Versions de RE:ARM
 
+## 1.14.0 · 2026-12-14
+
+Nouveau : la connexion au drone reste ouverte quand on ferme le panneau, et les paramètres ArduPilot déjà lus s'ouvrent immédiatement.
+
+SHA-256 de l'APK : `f7cfe16454c658a56c2a8b7bb663bb43ba23545aa77ee6b0f9e26c691ffcd7fd`
+
 ## 1.13.1 · 2026-12-13
 
 Corrections des rates Betaflight
