@@ -1,25 +1,15 @@
 {
-  "version": "1.18.2",
+  "version": "1.18.3",
   "date": "2026-12-15",
-  "notes": "Nouveau « Vol de calibration » :\n- Les 6 étapes du vol type en dalles animées : le drone et le manche à bouger, l'action à réaliser, le temps, ce que RE:ARM mesure.\n- Coche les étapes faites, importe le log : RE:ARM retrouve chaque étape, dit si elle est validée ou incomplète et ce qu'il faut refaire au prochain vol.\n\nChannels : nouvelle section « Gouvernes : commande et réponse » (logs ArduPilot) :\n- Rotation demandée et obtenue sur chaque axe, commande envoyée et sortie de chaque servo avec MIN, TRIM et MAX.\n- Repère quand l'appareil tourne à l'opposé de la consigne, une réponse plus faible d'un côté, une commande permanente pour voler à plat ou des gouvernes trop peu sollicitées.",
+  "notes": "Connexion au drone plus fiable, et journal de connexion pour comprendre les problèmes.\n\n- Backpack ELRS (WiFi) : une ancienne connexion ne coupe plus la nouvelle. Si le WiFi du backpack se perd ou que plus rien n'arrive, la liaison se rétablit d'elle-même pendant 30 s.\n- USB-C : un appareil branché n'est plus pris en compte deux fois ; il est retrouvé en revenant dans l'application ; le démarrage d'une carte ArduPilot (bootloader) ne fait plus échouer la connexion ; un module ELRS est ouvert directement au bon débit (460 800 bauds) ; la détection fait un deuxième essai.\n- Page Télémétrie : un module ELRS branché en USB-C se connecte tout seul. Nouvelle case « Cadence fixe 4 Hz, comme QGroundControl ».\n- Journal de connexion, un fichier par jour dans Documents/RE-ARM/Journaux : connexions, réseau WiFi, autorisations USB, détection du contrôleur, débit, pertes, silences, cadences de télémétrie et état de la radio. Bouton « Journal de connexion » dans le panneau Drone, la page Télémétrie et Mes drones, avec Partager.\n- Chaque séance de télémétrie ArduPilot est enregistrée au format .tlog (comme QGroundControl), à partager depuis la même fenêtre.\n- Application de bureau : Windows seulement pour cette version.",
   "apk": "RE-ARM.apk",
-  "size": 9140466,
-  "sha256": "c9e280456589d911164baca87a220399228c98a76107b65550d99b2f177ae58b",
+  "size": 9152234,
+  "sha256": "15825892f441d92a7e980d18e4af7d8f4f5d227ff3f1b8b2685be1a484191a96",
   "desktop": {
     "win-x64": {
-      "file": "RE-ARM-Setup-1.18.2.exe",
-      "size": 127956284,
-      "sha256": "b5c72d89b778f5b12a313f81bd66bf6a0297e2e37759520571ca7cc7b85f8287"
-    },
-    "linux-arm64": {
-      "file": "RE-ARM-1.18.2-arm64.AppImage",
-      "size": 134671337,
-      "sha256": "1cb66dfa9225961af3a70d8566046807824f6c82942666c6ab598a3ff796f8f0"
-    },
-    "linux-x64": {
-      "file": "RE-ARM-1.18.2-x86_64.AppImage",
-      "size": 133608159,
-      "sha256": "6f085669757cd48c5d581d0391b0d50ab97731b29f72f44eef1c72d800d791e6"
+      "file": "RE-ARM-Setup-1.18.3.exe",
+      "size": 127963154,
+      "sha256": "6a2adddc5a73362cfa726693f63f43bd558d9e852f0a1cceacaa92c9fff7bc1a"
     }
   }
 }

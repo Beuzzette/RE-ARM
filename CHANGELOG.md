@@ -1,5 +1,18 @@
 # Versions de RE:ARM
 
+## 1.18.3 · 2026-12-15
+
+Connexion au drone plus fiable, et journal de connexion pour comprendre les problèmes.
+
+- Backpack ELRS (WiFi) : une ancienne connexion ne coupe plus la nouvelle. Si le WiFi du backpack se perd ou que plus rien n'arrive, la liaison se rétablit d'elle-même pendant 30 s.
+- USB-C : un appareil branché n'est plus pris en compte deux fois ; il est retrouvé en revenant dans l'application ; le démarrage d'une carte ArduPilot (bootloader) ne fait plus échouer la connexion ; un module ELRS est ouvert directement au bon débit (460 800 bauds) ; la détection fait un deuxième essai.
+- Page Télémétrie : un module ELRS branché en USB-C se connecte tout seul. Nouvelle case « Cadence fixe 4 Hz, comme QGroundControl ».
+- Journal de connexion, un fichier par jour dans Documents/RE-ARM/Journaux : connexions, réseau WiFi, autorisations USB, détection du contrôleur, débit, pertes, silences, cadences de télémétrie et état de la radio. Bouton « Journal de connexion » dans le panneau Drone, la page Télémétrie et Mes drones, avec Partager.
+- Chaque séance de télémétrie ArduPilot est enregistrée au format .tlog (comme QGroundControl), à partager depuis la même fenêtre.
+- Application de bureau : Windows seulement pour cette version.
+
+SHA-256 de l'APK : `15825892f441d92a7e980d18e4af7d8f4f5d227ff3f1b8b2685be1a484191a96`
+
 ## 1.18.2 · 2026-12-15
 
 Nouveau « Vol de calibration » :
