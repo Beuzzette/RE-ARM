@@ -1,5 +1,17 @@
 # Versions de RE:ARM
 
+## 1.18.2 · 2026-12-15
+
+Nouveau « Vol de calibration » :
+- Les 6 étapes du vol type en dalles animées : le drone et le manche à bouger, l'action à réaliser, le temps, ce que RE:ARM mesure.
+- Coche les étapes faites, importe le log : RE:ARM retrouve chaque étape, dit si elle est validée ou incomplète et ce qu'il faut refaire au prochain vol.
+
+Channels : nouvelle section « Gouvernes : commande et réponse » (logs ArduPilot) :
+- Rotation demandée et obtenue sur chaque axe, commande envoyée et sortie de chaque servo avec MIN, TRIM et MAX.
+- Repère quand l'appareil tourne à l'opposé de la consigne, une réponse plus faible d'un côté, une commande permanente pour voler à plat ou des gouvernes trop peu sollicitées.
+
+SHA-256 de l'APK : `c9e280456589d911164baca87a220399228c98a76107b65550d99b2f177ae58b`
+
 ## 1.18.1 · 2026-12-14
 
 Correction : les notes de mise à jour sont repliées sur quelques lignes, avec « Afficher tout » pour les lire en entier. Le panneau de version ne dépasse plus de l'écran.
