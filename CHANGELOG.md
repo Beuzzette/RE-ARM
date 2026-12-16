@@ -1,5 +1,16 @@
 # Versions de RE:ARM
 
+## 1.18.4 · 2026-12-16
+
+Nouvelle carte « Liaison » dans l'analyse : comprendre pourquoi la télémétrie est lente ou saccadée.
+
+- En ouvrant un .tlog (RE:ARM, QGroundControl, Mission Planner) ou un .rlog : un verdict en clair, la part de la liaison prise par chaque appareil (drone, ordinateur de bord, GPS externe, nacelle…), les cadences demandées et reçues, les messages perdus et les coupures.
+- En ouvrant un log .BIN : ce que le drone a noté de sa radio (tampon plein) et de ses ports MAVLink (télémétrie ralentie par ArduPilot, appareil dont les messages sont relayés vers la radio).
+- Chaque constat est expliqué simplement, avec ce qu'il faut faire (par exemple l'option « Don't forward mavlink to/from » sur le port d'un appareil qui encombre la radio). Les détails techniques et les courbes sont dans une partie repliable.
+- Application de bureau : Windows seulement pour cette version.
+
+SHA-256 de l'APK : `0372877c9f1df459d62cb84e8ba1602b4075b84d4b9243ff7bf23e2bd64c98ad`
+
 ## 1.18.3 · 2026-12-15
 
 Connexion au drone plus fiable, et journal de connexion pour comprendre les problèmes.
