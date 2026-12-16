@@ -1,5 +1,14 @@
 # Versions de RE:ARM
 
+## 1.18.11 · 2026-12-16
+
+- Import du Blackbox (mémoire flash) plus rapide : demandes enchaînées au contrôleur et lecture USB par gros blocs sur Android.
+- Durée estimée selon la vitesse réellement mesurée ; vitesse notée dans le journal de connexion.
+- Nouveau : mode clé USB pour la mémoire flash, la façon la plus rapide de récupérer les vols sur ordinateur.
+- Application de bureau : Windows seulement pour cette version.
+
+SHA-256 de l'APK : `5170f738b69337faa532e50b5163fb50d4c4262949795f26df331c5735a0ad9c`
+
 ## 1.18.10 · 2026-12-16
 
 - Réglages par thème (Betaflight) : 3 colonnes Réglage / Valeur / Description, et listes déroulantes pour les réglages à choix, selon la version du firmware (4.3 à 2026.12).
