@@ -1,15 +1,15 @@
 {
-  "version": "1.18.4",
+  "version": "1.18.5",
   "date": "2026-12-16",
-  "notes": "Nouvelle carte « Liaison » dans l'analyse : comprendre pourquoi la télémétrie est lente ou saccadée.\n\n- En ouvrant un .tlog (RE:ARM, QGroundControl, Mission Planner) ou un .rlog : un verdict en clair, la part de la liaison prise par chaque appareil (drone, ordinateur de bord, GPS externe, nacelle…), les cadences demandées et reçues, les messages perdus et les coupures.\n- En ouvrant un log .BIN : ce que le drone a noté de sa radio (tampon plein) et de ses ports MAVLink (télémétrie ralentie par ArduPilot, appareil dont les messages sont relayés vers la radio).\n- Chaque constat est expliqué simplement, avec ce qu'il faut faire (par exemple l'option « Don't forward mavlink to/from » sur le port d'un appareil qui encombre la radio). Les détails techniques et les courbes sont dans une partie repliable.\n- Application de bureau : Windows seulement pour cette version.",
+  "notes": "Télémétrie plus fluide en backpack ELRS (ArduPilot)\n- L'application ne demande plus au drone que les messages qu'elle affiche (attitude, position, cap et vitesse, GPS, état, batterie, voies radio, point de départ). Sur une liaison ELRS limitée, plus de la moitié du débit partait auparavant dans des messages inutiles au téléphone : l'attitude et la position arrivent nettement plus souvent.\n- Les cadences laissées par d'autres logiciels (Mission Planner, QGroundControl) ne viennent plus encombrer la liaison.\n- Repli automatique sur l'ancienne méthode pour les contrôleurs qui ne gèrent pas cette demande.\n- En fin de séance, le drone retrouve des cadences normales pour le logiciel suivant.\n\nAnalyse de vol, carte Liaison\n- Nouveau constat : part du débit du drone occupée par des messages que l'application n'affiche pas.\n- Nouveau constat : le drone réclame des données de terrain (conseil TERRAIN_ENABLE et ce qu'on perd en le désactivant).\n- Application de bureau : Windows seulement pour cette version.",
   "apk": "RE-ARM.apk",
-  "size": 9170754,
-  "sha256": "0372877c9f1df459d62cb84e8ba1602b4075b84d4b9243ff7bf23e2bd64c98ad",
+  "size": 9172370,
+  "sha256": "86b6d6ead68783fa29e6d20270a7c17e0eb74ada1afc002cbc7d409a8b673c10",
   "desktop": {
     "win-x64": {
-      "file": "RE-ARM-Setup-1.18.4.exe",
-      "size": 127975466,
-      "sha256": "e83081500c0e3eede98db46132ac7a63ef4e819b0354e30e6520d7114d1c6e36"
+      "file": "RE-ARM-Setup-1.18.5.exe",
+      "size": 127976822,
+      "sha256": "ca0689196f33b541897fff31ea1cd27d0926cc2c2370404386940ba47a01c1ec"
     }
   }
 }

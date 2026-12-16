@@ -1,5 +1,20 @@
 # Versions de RE:ARM
 
+## 1.18.5 · 2026-12-16
+
+Télémétrie plus fluide en backpack ELRS (ArduPilot)
+- L'application ne demande plus au drone que les messages qu'elle affiche (attitude, position, cap et vitesse, GPS, état, batterie, voies radio, point de départ). Sur une liaison ELRS limitée, plus de la moitié du débit partait auparavant dans des messages inutiles au téléphone : l'attitude et la position arrivent nettement plus souvent.
+- Les cadences laissées par d'autres logiciels (Mission Planner, QGroundControl) ne viennent plus encombrer la liaison.
+- Repli automatique sur l'ancienne méthode pour les contrôleurs qui ne gèrent pas cette demande.
+- En fin de séance, le drone retrouve des cadences normales pour le logiciel suivant.
+
+Analyse de vol, carte Liaison
+- Nouveau constat : part du débit du drone occupée par des messages que l'application n'affiche pas.
+- Nouveau constat : le drone réclame des données de terrain (conseil TERRAIN_ENABLE et ce qu'on perd en le désactivant).
+- Application de bureau : Windows seulement pour cette version.
+
+SHA-256 de l'APK : `86b6d6ead68783fa29e6d20270a7c17e0eb74ada1afc002cbc7d409a8b673c10`
+
 ## 1.18.4 · 2026-12-16
 
 Nouvelle carte « Liaison » dans l'analyse : comprendre pourquoi la télémétrie est lente ou saccadée.
