@@ -1,15 +1,15 @@
 {
-  "version": "1.18.12",
+  "version": "1.19.0",
   "date": "2026-12-16",
-  "notes": "- Import du Blackbox sur ordinateur environ 5 fois plus rapide : le contrôleur passe en mode clé USB, l'application trouve son lecteur toute seule et liste les vols.\n- Le mode clé USB ne s'affiche plus comme une erreur.\n- « Paramétrer le drone » (Betaflight) : bouton pour lire directement la configuration du drone connecté.\n- Télémétrie Betaflight par USB plus robuste.\n- Application de bureau : Windows seulement pour cette version.",
+  "notes": "Nouveau : comparer deux configurations Betaflight\n- Page Comparer, onglet Betaflight : deux sauvegardes CLI (diff all ou dump) ou archives .json RE:ARM.\n- Réglages généraux, profils PID et rates, ports série, modes AUX et fonctions, regroupés par thème avec leur explication.\n- Export du tableau (.csv) et des réglages de B qui diffèrent, en lignes CLI prêtes à envoyer (.txt).\n- Application de bureau : Windows seulement pour cette version.",
   "apk": "RE-ARM.apk",
-  "size": 9190570,
-  "sha256": "9150347ef4cafa85dec9322d83727366cbf8a0faec100b3500b43e892a74ee3b",
+  "size": 9192546,
+  "sha256": "3c8a59d80e57a841f3db29b889e905eeb7f0c10151c2bc42efadea5a1e8de81b",
   "desktop": {
     "win-x64": {
-      "file": "RE-ARM-Setup-1.18.12.exe",
-      "size": 127993427,
-      "sha256": "d31a1d3011d194ae454bf04e9352044083768416e1751d4690c660ecb7f8de29"
+      "file": "RE-ARM-Setup-1.19.0.exe",
+      "size": 127994618,
+      "sha256": "b5455c2d5af4099d926930393d8f1c28587c245e0cf0ad428fa17c2491fff69a"
     }
   }
 }

@@ -1,5 +1,15 @@
 # Versions de RE:ARM
 
+## 1.19.0 · 2026-12-16
+
+Nouveau : comparer deux configurations Betaflight
+- Page Comparer, onglet Betaflight : deux sauvegardes CLI (diff all ou dump) ou archives .json RE:ARM.
+- Réglages généraux, profils PID et rates, ports série, modes AUX et fonctions, regroupés par thème avec leur explication.
+- Export du tableau (.csv) et des réglages de B qui diffèrent, en lignes CLI prêtes à envoyer (.txt).
+- Application de bureau : Windows seulement pour cette version.
+
+SHA-256 de l'APK : `3c8a59d80e57a841f3db29b889e905eeb7f0c10151c2bc42efadea5a1e8de81b`
+
 ## 1.18.12 · 2026-12-16
 
 - Import du Blackbox sur ordinateur environ 5 fois plus rapide : le contrôleur passe en mode clé USB, l'application trouve son lecteur toute seule et liste les vols.
