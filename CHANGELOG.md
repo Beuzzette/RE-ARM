@@ -1,5 +1,14 @@
 # Versions de RE:ARM
 
+## 1.18.10 · 2026-12-16
+
+- Réglages par thème (Betaflight) : 3 colonnes Réglage / Valeur / Description, et listes déroulantes pour les réglages à choix, selon la version du firmware (4.3 à 2026.12).
+- Panneau du drone : boutons pleine largeur, séparateurs entre informations, actions, Blackbox et Déconnecter.
+- Mémoire flash presque pleine ou pleine : pourcentage affiché et avertissement.
+- Application de bureau : Windows seulement pour cette version.
+
+SHA-256 de l'APK : `105fa0f0c9ea36199a2a7a07bfe3eca0c9e6b050579b3cef7b7a504c1d4ea794`
+
 ## 1.18.9 · 2026-12-16
 
 - Télémétrie Betaflight en USB-C : le tangage n'est plus inversé.
