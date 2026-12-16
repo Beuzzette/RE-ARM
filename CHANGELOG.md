@@ -1,5 +1,16 @@
 # Versions de RE:ARM
 
+## 1.18.8 · 2026-12-16
+
+Betaflight et INAV en USB
+- Télémétrie en direct par le câble USB : attitude, GPS, altitude, batterie et mode, depuis le panneau du drone ou la page Télémétrie (contrôleur reconnu tout seul).
+- « Lire la configuration du drone » est proposé en premier à la connexion.
+- Envoi d'une configuration : si tout est accepté et relu correctement, elle est enregistrée et le contrôleur redémarre tout seul, avec un message de confirmation.
+- Réglages par thème : une explication simple pour chaque thème et chaque réglage.
+- Application de bureau : Windows seulement pour cette version.
+
+SHA-256 de l'APK : `1f1fa6de29601c56171938033be43bced0c7620a06fb82c1a548061ce065d3e4`
+
 ## 1.18.7 · 2026-12-16
 
 Retrouver mon drone
