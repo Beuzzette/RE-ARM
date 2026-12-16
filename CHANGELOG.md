@@ -1,5 +1,15 @@
 # Versions de RE:ARM
 
+## 1.18.7 · 2026-12-16
+
+Retrouver mon drone
+- « J'ai retrouvé mon drone » affiche directement un résumé (heure du crash, heure retrouvé, durée de la recherche), sans question intermédiaire.
+- Confirmer (vert) enregistre le drone dans l'historique et remet la boussole à zéro pour une nouvelle recherche ; Annuler (rouge) revient au cap et à la distance.
+- La date du crash s'affiche quand il remonte à un autre jour.
+- Application de bureau : Windows seulement pour cette version.
+
+SHA-256 de l'APK : `a20cb2a719a0631a9fc54f600700eceb5cf3ba504c8ca2dfe92d02efd0244379`
+
 ## 1.18.6 · 2026-12-16
 
 Journal de connexion
