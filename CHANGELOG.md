@@ -1,5 +1,15 @@
 # Versions de RE:ARM
 
+## 1.18.12 · 2026-12-16
+
+- Import du Blackbox sur ordinateur environ 5 fois plus rapide : le contrôleur passe en mode clé USB, l'application trouve son lecteur toute seule et liste les vols.
+- Le mode clé USB ne s'affiche plus comme une erreur.
+- « Paramétrer le drone » (Betaflight) : bouton pour lire directement la configuration du drone connecté.
+- Télémétrie Betaflight par USB plus robuste.
+- Application de bureau : Windows seulement pour cette version.
+
+SHA-256 de l'APK : `9150347ef4cafa85dec9322d83727366cbf8a0faec100b3500b43e892a74ee3b`
+
 ## 1.18.11 · 2026-12-16
 
 - Import du Blackbox (mémoire flash) plus rapide : demandes enchaînées au contrôleur et lecture USB par gros blocs sur Android.

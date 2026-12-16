@@ -1,15 +1,15 @@
 {
-  "version": "1.18.11",
+  "version": "1.18.12",
   "date": "2026-12-16",
-  "notes": "- Import du Blackbox (mémoire flash) plus rapide : demandes enchaînées au contrôleur et lecture USB par gros blocs sur Android.\n- Durée estimée selon la vitesse réellement mesurée ; vitesse notée dans le journal de connexion.\n- Nouveau : mode clé USB pour la mémoire flash, la façon la plus rapide de récupérer les vols sur ordinateur.\n- Application de bureau : Windows seulement pour cette version.",
+  "notes": "- Import du Blackbox sur ordinateur environ 5 fois plus rapide : le contrôleur passe en mode clé USB, l'application trouve son lecteur toute seule et liste les vols.\n- Le mode clé USB ne s'affiche plus comme une erreur.\n- « Paramétrer le drone » (Betaflight) : bouton pour lire directement la configuration du drone connecté.\n- Télémétrie Betaflight par USB plus robuste.\n- Application de bureau : Windows seulement pour cette version.",
   "apk": "RE-ARM.apk",
-  "size": 9189678,
-  "sha256": "5170f738b69337faa532e50b5163fb50d4c4262949795f26df331c5735a0ad9c",
+  "size": 9190570,
+  "sha256": "9150347ef4cafa85dec9322d83727366cbf8a0faec100b3500b43e892a74ee3b",
   "desktop": {
     "win-x64": {
-      "file": "RE-ARM-Setup-1.18.11.exe",
-      "size": 127991410,
-      "sha256": "7b2146c348a27504b177f2499b9558ff22048012e89bb827d2b25b0271274792"
+      "file": "RE-ARM-Setup-1.18.12.exe",
+      "size": 127993427,
+      "sha256": "d31a1d3011d194ae454bf04e9352044083768416e1751d4690c660ecb7f8de29"
     }
   }
 }
