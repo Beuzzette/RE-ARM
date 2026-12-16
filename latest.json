@@ -1,15 +1,15 @@
 {
-  "version": "1.18.5",
+  "version": "1.18.6",
   "date": "2026-12-16",
-  "notes": "Télémétrie plus fluide en backpack ELRS (ArduPilot)\n- L'application ne demande plus au drone que les messages qu'elle affiche (attitude, position, cap et vitesse, GPS, état, batterie, voies radio, point de départ). Sur une liaison ELRS limitée, plus de la moitié du débit partait auparavant dans des messages inutiles au téléphone : l'attitude et la position arrivent nettement plus souvent.\n- Les cadences laissées par d'autres logiciels (Mission Planner, QGroundControl) ne viennent plus encombrer la liaison.\n- Repli automatique sur l'ancienne méthode pour les contrôleurs qui ne gèrent pas cette demande.\n- En fin de séance, le drone retrouve des cadences normales pour le logiciel suivant.\n\nAnalyse de vol, carte Liaison\n- Nouveau constat : part du débit du drone occupée par des messages que l'application n'affiche pas.\n- Nouveau constat : le drone réclame des données de terrain (conseil TERRAIN_ENABLE et ce qu'on perd en le désactivant).\n- Application de bureau : Windows seulement pour cette version.",
+  "notes": "Journal de connexion\n- Sélection de plusieurs fichiers (journaux et enregistrements .tlog) pour les sauvegarder ou les supprimer.\n- « Sauvegarder » demande où ranger les fichiers, sur téléphone comme sur ordinateur (un fichier : dossier et nom au choix ; plusieurs : un dossier).\n- L'enregistrement de télémétrie en cours est protégé tant que la séance n'est pas finie.\n\nRetrouver mon drone\n- Historique des drones retrouvés (date, drone, durée de la recherche, position), effaçable entrée par entrée ou en entier.\n- Une fois le drone retrouvé, l'outil se remet à zéro pour la recherche suivante, avec un résumé court (heure du crash, heure retrouvé, durée) et la possibilité d'annuler.\n- Application de bureau : Windows seulement pour cette version.",
   "apk": "RE-ARM.apk",
-  "size": 9172370,
-  "sha256": "86b6d6ead68783fa29e6d20270a7c17e0eb74ada1afc002cbc7d409a8b673c10",
+  "size": 9176142,
+  "sha256": "1fb9611f18e0583c7a132b359a5defb1d88c1ccef906a54e0a359f3a2f5dc3dd",
   "desktop": {
     "win-x64": {
-      "file": "RE-ARM-Setup-1.18.5.exe",
-      "size": 127976822,
-      "sha256": "ca0689196f33b541897fff31ea1cd27d0926cc2c2370404386940ba47a01c1ec"
+      "file": "RE-ARM-Setup-1.18.6.exe",
+      "size": 127979177,
+      "sha256": "de3f57d96fb26b8e1b45c9d6da266169637441f7410660ef9f2bed68b35d0741"
     }
   }
 }

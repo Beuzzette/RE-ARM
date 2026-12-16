@@ -1,5 +1,19 @@
 # Versions de RE:ARM
 
+## 1.18.6 · 2026-12-16
+
+Journal de connexion
+- Sélection de plusieurs fichiers (journaux et enregistrements .tlog) pour les sauvegarder ou les supprimer.
+- « Sauvegarder » demande où ranger les fichiers, sur téléphone comme sur ordinateur (un fichier : dossier et nom au choix ; plusieurs : un dossier).
+- L'enregistrement de télémétrie en cours est protégé tant que la séance n'est pas finie.
+
+Retrouver mon drone
+- Historique des drones retrouvés (date, drone, durée de la recherche, position), effaçable entrée par entrée ou en entier.
+- Une fois le drone retrouvé, l'outil se remet à zéro pour la recherche suivante, avec un résumé court (heure du crash, heure retrouvé, durée) et la possibilité d'annuler.
+- Application de bureau : Windows seulement pour cette version.
+
+SHA-256 de l'APK : `1fb9611f18e0583c7a132b359a5defb1d88c1ccef906a54e0a359f3a2f5dc3dd`
+
 ## 1.18.5 · 2026-12-16
 
 Télémétrie plus fluide en backpack ELRS (ArduPilot)
