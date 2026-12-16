@@ -1,5 +1,15 @@
 # Versions de RE:ARM
 
+## 1.18.9 · 2026-12-16
+
+- Télémétrie Betaflight en USB-C : le tangage n'est plus inversé.
+- Panneau du drone plus clair sur téléphone : un bouton par action, centré, avec une aide courte.
+- Drone déjà connecté : la page Télémétrie ouvre directement sa télémétrie, sans « Se connecter ».
+- « Déconnecter » est en bas du panneau et demande une confirmation.
+- Application de bureau : Windows seulement pour cette version.
+
+SHA-256 de l'APK : `7cf18a5a0d0e5445691c9a0ed8094a8ac669df3caa1780c85eb5f668abd6198d`
+
 ## 1.18.8 · 2026-12-16
 
 Betaflight et INAV en USB

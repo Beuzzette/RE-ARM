@@ -1,15 +1,15 @@
 {
-  "version": "1.18.8",
+  "version": "1.18.9",
   "date": "2026-12-16",
-  "notes": "Betaflight et INAV en USB\n- Télémétrie en direct par le câble USB : attitude, GPS, altitude, batterie et mode, depuis le panneau du drone ou la page Télémétrie (contrôleur reconnu tout seul).\n- « Lire la configuration du drone » est proposé en premier à la connexion.\n- Envoi d'une configuration : si tout est accepté et relu correctement, elle est enregistrée et le contrôleur redémarre tout seul, avec un message de confirmation.\n- Réglages par thème : une explication simple pour chaque thème et chaque réglage.\n- Application de bureau : Windows seulement pour cette version.",
+  "notes": "- Télémétrie Betaflight en USB-C : le tangage n'est plus inversé.\n- Panneau du drone plus clair sur téléphone : un bouton par action, centré, avec une aide courte.\n- Drone déjà connecté : la page Télémétrie ouvre directement sa télémétrie, sans « Se connecter ».\n- « Déconnecter » est en bas du panneau et demande une confirmation.\n- Application de bureau : Windows seulement pour cette version.",
   "apk": "RE-ARM.apk",
-  "size": 9182850,
-  "sha256": "1f1fa6de29601c56171938033be43bced0c7620a06fb82c1a548061ce065d3e4",
+  "size": 9183510,
+  "sha256": "7cf18a5a0d0e5445691c9a0ed8094a8ac669df3caa1780c85eb5f668abd6198d",
   "desktop": {
     "win-x64": {
-      "file": "RE-ARM-Setup-1.18.8.exe",
-      "size": 127984461,
-      "sha256": "bb4e39b6c8cb5b18b5074b5505a92553cc39a1be69c948864a7d8e8fceb68f6f"
+      "file": "RE-ARM-Setup-1.18.9.exe",
+      "size": 127984896,
+      "sha256": "70fb8e709c7560fbcb9dbb72c6aa92f94d71986af06db59128859e8c00efb8fd"
     }
   }
 }
