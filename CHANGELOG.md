@@ -1,5 +1,13 @@
 # Versions de RE:ARM
 
+## 1.20.1 · 2026-12-17
+
+**Améliorations**
+- Les messages et confirmations s'affichent aux couleurs de l'application, sans bloquer l'écran.
+- Connexion au drone et ouverture des logs réorganisées et couvertes par de nouveaux tests, pour plus de fiabilité.
+
+SHA-256 de l'APK : `88b5fd3f2c844013af38ca28a4881464e5fd0584343ec3bfb0ebd28b0101bec2`
+
 ## 1.20.0 · 2026-12-17
 
 Nouveau : onglet Centrage (ailes volantes et VTOL ArduPlane)

@@ -1,15 +1,15 @@
 {
-  "version": "1.20.0",
+  "version": "1.20.1",
   "date": "2026-12-17",
-  "notes": "Nouveau : onglet Centrage (ailes volantes et VTOL ArduPlane)\n- Stabilité en vol avion d'après la profondeur selon la vitesse : stable, proche du point neutre ou instable.\n- Marge en mm en comparant deux vols après un déplacement connu du centrage.\n- Retour à plat après perturbation : amorti ou oscillant.\n- VTOL : position du centre de gravité par rapport aux moteurs en stationnaire.",
+  "notes": "**Améliorations**\n- Les messages et confirmations s'affichent aux couleurs de l'application, sans bloquer l'écran.\n- Connexion au drone et ouverture des logs réorganisées et couvertes par de nouveaux tests, pour plus de fiabilité.",
   "apk": "RE-ARM.apk",
-  "size": 9215295,
-  "sha256": "754267d47beb3d184f5c80958ded6a52c9374481eaf35c01de01131fa75d9cd5",
+  "size": 9217595,
+  "sha256": "88b5fd3f2c844013af38ca28a4881464e5fd0584343ec3bfb0ebd28b0101bec2",
   "desktop": {
     "win-x64": {
-      "file": "RE-ARM-Setup-1.20.0.exe",
-      "size": 128153998,
-      "sha256": "2559dc2535ebf311463fe34cf219b0ca02d7ab8b98c5ef74cfefcb37e5d0c262"
+      "file": "RE-ARM-Setup-1.20.1.exe",
+      "size": 128156673,
+      "sha256": "cbb1dad50118f7ae0f70193a0194f0c189fae9e8d676ec6eab5acfda812b8364"
     }
   }
 }
