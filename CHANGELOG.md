@@ -1,5 +1,15 @@
 # Versions de RE:ARM
 
+## 1.19.1 · 2026-12-17
+
+Fiabilité et sécurité
+- Une erreur imprévue n'affiche plus d'écran blanc : un message permet de réessayer sans relancer l'application, et l'erreur est notée dans le journal de connexion.
+- Mises à jour : l'empreinte du fichier téléchargé est désormais toujours vérifiée avant l'installation (Android et Windows).
+- Carte 3D : composants mis à jour (correctifs de sécurité).
+- Contrôles automatiques renforcés sur l'envoi de configuration Betaflight, la communication avec le contrôleur, la lecture des fichiers de paramètres et la détection du drone.
+
+SHA-256 de l'APK : `c335c644c0b91e53d71c47e958ee4fa505835243dfcb996af9064621894ebd16`
+
 ## 1.19.0 · 2026-12-16
 
 Nouveau : comparer deux configurations Betaflight
