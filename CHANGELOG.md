@@ -1,5 +1,15 @@
 # Versions de RE:ARM
 
+## 1.20.0 · 2026-12-17
+
+Nouveau : onglet Centrage (ailes volantes et VTOL ArduPlane)
+- Stabilité en vol avion d'après la profondeur selon la vitesse : stable, proche du point neutre ou instable.
+- Marge en mm en comparant deux vols après un déplacement connu du centrage.
+- Retour à plat après perturbation : amorti ou oscillant.
+- VTOL : position du centre de gravité par rapport aux moteurs en stationnaire.
+
+SHA-256 de l'APK : `754267d47beb3d184f5c80958ded6a52c9374481eaf35c01de01131fa75d9cd5`
+
 ## 1.19.1 · 2026-12-17
 
 Fiabilité et sécurité

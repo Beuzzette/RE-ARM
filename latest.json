@@ -1,15 +1,15 @@
 {
-  "version": "1.19.1",
+  "version": "1.20.0",
   "date": "2026-12-17",
-  "notes": "Fiabilité et sécurité\n- Une erreur imprévue n'affiche plus d'écran blanc : un message permet de réessayer sans relancer l'application, et l'erreur est notée dans le journal de connexion.\n- Mises à jour : l'empreinte du fichier téléchargé est désormais toujours vérifiée avant l'installation (Android et Windows).\n- Carte 3D : composants mis à jour (correctifs de sécurité).\n- Contrôles automatiques renforcés sur l'envoi de configuration Betaflight, la communication avec le contrôleur, la lecture des fichiers de paramètres et la détection du drone.",
+  "notes": "Nouveau : onglet Centrage (ailes volantes et VTOL ArduPlane)\n- Stabilité en vol avion d'après la profondeur selon la vitesse : stable, proche du point neutre ou instable.\n- Marge en mm en comparant deux vols après un déplacement connu du centrage.\n- Retour à plat après perturbation : amorti ou oscillant.\n- VTOL : position du centre de gravité par rapport aux moteurs en stationnaire.",
   "apk": "RE-ARM.apk",
-  "size": 9208095,
-  "sha256": "c335c644c0b91e53d71c47e958ee4fa505835243dfcb996af9064621894ebd16",
+  "size": 9215295,
+  "sha256": "754267d47beb3d184f5c80958ded6a52c9374481eaf35c01de01131fa75d9cd5",
   "desktop": {
     "win-x64": {
-      "file": "RE-ARM-Setup-1.19.1.exe",
-      "size": 128148943,
-      "sha256": "1b4917ef2a7c48f4186439bd9fb9c69e0611cb08bb4b6a82d1f1fbc5940178fb"
+      "file": "RE-ARM-Setup-1.20.0.exe",
+      "size": 128153998,
+      "sha256": "2559dc2535ebf311463fe34cf219b0ca02d7ab8b98c5ef74cfefcb37e5d0c262"
     }
   }
 }
